@@ -1,0 +1,7 @@
+﻿<select class="mapped-tag form-select">
+    <option value="">-- Select --</option>
+    @foreach (var item in Model.Items)
+    {
+        <option value="@item">@item</option>
+    }
+</select>

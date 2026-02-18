@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xml:lang="en-us" lang="en-us" xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+<title>Appendix A Common ITAM “Critical Fields”</title>
+<link rel="stylesheet" type="text/css" href="../css/epub.css" />
+
+</head>
+<body><section epub:type="appendix" role="doc-appendix" aria-labelledby="appendix01">
+<h1 class="chaptertitle"><strong><a href="05_Contents.xhtml#id_200"><span id="page_137" role="doc-pagebreak" aria-label="page 137" />APPENDIX A</a></strong></h1>
+<section>
+<h2 class="head2"><strong>Common ITAM “Critical Fields”</strong></h2>
+<p class="noindent">Following is a list of data record fields and inputs typically flagged as “critical” for <em>The Pragmatic ITAM Method</em>. This list includes the usual field name, notes about the information it carries, the usual source that can deliver the data to the CMDB or Asset MDR, and ease of automation. Ease of automation represents the following degrees of difficulty:</p>
+<ul class="unlist"><li class="C199"> Easy—should be expected as part of any action</li>
+<li class="C199"> Medium—requires some procedural changes or manual research efforts</li>
+<li class="C199"> Hard—no expectation of automated data entry</li>
+</ul>
+<p class="indent">Do remember that each CMDB and Asset MDR manufacturer designs their tools slightly different. Field names can vary; fields can be in different tables. However, even if a critical field is missing from the pristine installation, most all modern CMDBs/Asset MDRs allow for customization to overcome the oversight.</p>
+<table class="table1">
+<tr class="T416_FirstRow"><td class="C410"><strong>#</strong></td>
+<td class="C410"><strong>Name</strong></td>
+<td class="C410"><strong>Notes</strong></td>
+<td class="C410"><strong>Source</strong></td>
+<td class="C412"><strong>Automation</strong></td>
+</tr>
+<tr class="T416_Row"><td class="C411"><strong>1</strong></td>
+<td class="C411">Asset Name</td>
+<td class="C411">NetBIOS or workgroup name</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T416_Row"><td class="C411"><strong>2</strong></td>
+<td class="C411">Last logged in username</td>
+<td class="C411">User name of most recent user to log in</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T416_Row"><td class="C411"><strong>3</strong></td>
+<td class="C411">Last logged in date</td>
+<td class="C411">Date stamp of most recent log in activity</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T416_Row"><td class="C411"><strong>4</strong></td>
+<td class="C411">Top logged in username</td>
+<td class="C411">User name with the most numerous logins</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T416_Row"><td class="C411"><strong>5</strong></td>
+<td class="C411">Make</td>
+<td class="C411">Manufacturer of the asset</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T416_LastRow"><td class="C411"><strong>6</strong></td>
+<td class="C411">Model</td>
+<td class="C411">Model name of the asset, set by the manufacturer</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+</table>
+<table class="table1">
+<tr class="T417_FirstRow"><td class="C411"><strong><span id="page_138" role="doc-pagebreak" aria-label="page 138" />7</strong></td>
+<td class="C411">Form factor</td>
+<td class="C411">Design description that usually denotes the functionality of the device: laptop, desktop, server, mobile, etc.</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>8</strong></td>
+<td class="C411">Motherboard socket count</td>
+<td class="C411">Total number of CPUs the installed motherboard can support</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>9</strong></td>
+<td class="C411">Serial number</td>
+<td class="C411">Unique identifier of the asset, set by the manufacturer</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>10</strong></td>
+<td class="C411">Warranty date</td>
+<td class="C411">Expiration date of manufacturer’s included service support guarantees; also considered the end of the useful life of the asset</td>
+<td class="C411">Research</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>11</strong></td>
+<td class="C411">Asset Tag</td>
+<td class="C411">Unique identified of the asset, applied by the owner of the asset</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>12</strong></td>
+<td class="C411">Location</td>
+<td class="C411">Description of the physical location where the device usually operations</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>13</strong></td>
+<td class="C411">Purchase order number</td>
+<td class="C411">Record number of the purchase order from the procurement system</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>14</strong></td>
+<td class="C411">Purchase Order Date</td>
+<td class="C411">Date of purchase order issuance</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>15</strong></td>
+<td class="C411">Cost center number</td>
+<td class="C411">General ledger code number or budgeting code number describing source dollars for the duly-purchased asset</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>16</strong></td>
+<td class="C411">Capital project number</td>
+<td class="C411">General ledger code number or budgeting code number describing specific project budget for the duly-purchased asset</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>17</strong></td>
+<td class="C411">Invoice Number</td>
+<td class="C411">Record number of the invoice issued to the procurement system</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>18</strong></td>
+<td class="C411">Invoice Number Date</td>
+<td class="C411">Date of invoice issuance</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>19</strong></td>
+<td class="C411">Order received date</td>
+<td class="C411">Date when physical possession of assets is made</td>
+<td class="C411">Inventory</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>20</strong></td>
+<td class="C411">Location received</td>
+<td class="C411">Location where physically delivery of assets is made</td>
+<td class="C411">Inventory</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T417_Row"><td class="C411"><strong>21</strong></td>
+<td class="C411">Purpose</td>
+<td class="C411">Description of the business function of the device to determining ‘rights of second use’: production, test, development, loaner, backup, etc.</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T417_LastRow"><td class="C411"><strong>22</strong></td>
+<td class="C411">Installed Date</td>
+<td class="C411">Date where device is connected to the computing environment to begin performing its designated function</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Medium</td>
+</tr>
+</table>
+<table class="table1">
+<tr class="T195_FirstRow"><td class="C411"><strong><span id="page_139" role="doc-pagebreak" aria-label="page 139" />23</strong></td>
+<td class="C411">Assigned To</td>
+<td class="C411">User who is responsible to the work and condition of the asset in question</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>24</strong></td>
+<td class="C411">Assigned Date</td>
+<td class="C411">Date where Assigned To user accepts responsibility for the device and its work</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>25</strong></td>
+<td class="C411">CPU Manufacturer</td>
+<td class="C411">Manufacturer of the central processing unit of the asset itself</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>26</strong></td>
+<td class="C411">CPU Model</td>
+<td class="C411">Model name of the central processing unit within the asset itself</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>27</strong></td>
+<td class="C411">CPU core count</td>
+<td class="C411">Number of discreet processors on the CPU die</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>28</strong></td>
+<td class="C411">Virtual or Physical device</td>
+<td class="C411">Flag indicating if the operating system environment (OSE) is located on a discreet physical device, or hosted within a cluster or server farm.</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>29</strong></td>
+<td class="C411">Host farm membership</td>
+<td class="C411">The physical server(s) that provide the hardware base to host virtualized OSEs</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>30</strong></td>
+<td class="C411">Last visual inspection date</td>
+<td class="C411">Date stamp of most recent visual inspection activity</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>31</strong></td>
+<td class="C411">Last visual inspector</td>
+<td class="C411">Name of individual who performed most recent visual inspection</td>
+<td class="C411">Visual Inspection</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>32</strong></td>
+<td class="C411">Disposal date</td>
+<td class="C411">Date stamp when organization is no longer in possession of the asset</td>
+<td class="C411">Certificate of Disposal</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>33</strong></td>
+<td class="C411">Certificate of Disposal number</td>
+<td class="C411">Document number showing custody of a particular asset has been transferred away from the organization</td>
+<td class="C411">Certificate of Disposal</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>34</strong></td>
+<td class="C411">Subscription End Date</td>
+<td class="C411">Date where subscription contracts are expected to expire</td>
+<td class="C411">Research</td>
+<td class="C413">Hard</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>35</strong></td>
+<td class="C411">Contract Number</td>
+<td class="C411">Record number of the underpinning documentation and agreement paperwork within the contract management database</td>
+<td class="C411">Procurement</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>36</strong></td>
+<td class="C411">Maintenance Right Quantities</td>
+<td class="C411">Stores the number of use rights covered by a maintenance or support agreement</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_Row"><td class="C411"><strong>37</strong></td>
+<td class="C411">Use Right Quantities</td>
+<td class="C411">Stores the number of use rights duly purchased for that software or subscription</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T195_LastRow"><td class="C411"><strong>38</strong></td>
+<td class="C411">Application ID</td>
+<td class="C411">Internal identification number of each discreet software name, edition, version, and build to which discovered software relates over to</td>
+<td class="C411">CMDB/ Asset MDR</td>
+<td class="C413">Medium</td>
+</tr>
+</table>
+<table class="table1">
+<tr class="T196_FirstRow"><td class="C411"><strong><span id="page_140" role="doc-pagebreak" aria-label="page 140" />39</strong></td>
+<td class="C411">General Ledger Number</td>
+<td class="C411">Identification code relating back to the budgetary source for the purchase</td>
+<td class="C411">Procurement</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T196_Row"><td class="C411"><strong>40</strong></td>
+<td class="C411">Software Installation Date</td>
+<td class="C411">Date stamp marking when the asset was deployed to the computing environment</td>
+<td class="C411">Discovery</td>
+<td class="C413">Easy</td>
+</tr>
+<tr class="T196_Row"><td class="C411"><strong>41</strong></td>
+<td class="C411">Software Last Activation Date</td>
+<td class="C411">Date stamp of most recently detect activity in the computing environment</td>
+<td class="C411">Discovery</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T196_Row"><td class="C411"><strong>42</strong></td>
+<td class="C411">Average Use Time (foreground/ background)</td>
+<td class="C411">Average measurement of the length of time the asset was actively used, and either directly or indirectly consuming CPU resources</td>
+<td class="C411">Discovery</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T196_Row"><td class="C411"><strong>43</strong></td>
+<td class="C411">Installation Source</td>
+<td class="C411">Origination of the software installation—package name, third- party, bring your own, etc.</td>
+<td class="C411">CMDB/ Asset MDR</td>
+<td class="C413">Medium</td>
+</tr>
+<tr class="T196_LastRow"><td class="C411"><strong>44</strong></td>
+<td class="C411">Publisher’s/ Manufacturer’s Sunset Date</td>
+<td class="C411">Date where manufacturer’s support for their product will terminate, or will become so prohibitively expensive, so that abandoning the current assets will be necessary</td>
+<td class="C411">Research</td>
+<td class="C413">Hard</td>
+</tr>
+</table>
+</section>
+</section>
+</body></html>

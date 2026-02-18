@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xml:lang="en-us" lang="en-us" xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+<title>Chapter 5 Starting The Pragmatic ITAM Method: Phase Three</title>
+<link rel="stylesheet" type="text/css" href="../css/epub.css" />
+
+</head>
+<body><section epub:type="chapter" role="doc-chapter" aria-labelledby="c01">
+<h1 class="chaptertitle"><strong><a href="05_Contents.xhtml#id_195"><span id="page_59" role="doc-pagebreak" aria-label="page 59" />CHAPTER 5</a></strong></h1>
+<section>
+<h2 class="head2"><strong>Starting The Pragmatic ITAM: Phase Three</strong></h2>
+<section>
+<h3 class="head3"><strong>Database Integrity Quotient (DbIQ)</strong></h3>
+<p class="noindent">In Phase One, we verified that our Single Source of Truth (SSoT) is penetrating the entire computing environment. Phase Two helped ensure the Asset Lifecycle flags match with the usage patterns detected by the SSoT. In this chapter, we will ensure the data collected by the SSoT is sufficient for our ITAM needs, especially as far as software asset activities are concerned.</p>
+<p class="indent">As stated before, most ITAM initiatives fail because they are overwhelmed by the sheer amount of data coming into the program. What we need is a way to organize the incoming data points to call out what pieces of information are missing and thereby direct the ITAM team’s investigative resources to those critical needs.</p>
+<p class="indent">René Descartes points us in the right direction with the concept of categorical doubt. We should not trust any data point (or, by extension, any data field) without knowing what it is telling us.</p>
+<p class="indent">By the end of this section, you will learn:</p>
+<ul class="unlist"><li class="C199"> Why <em>The Pragmatic ITAM Method</em> makes a distinction between asset records and configuration items</li>
+<li class="C199"> A test for determining which data fields and points are germane to the ITAM efforts</li>
+<li class="C199"> How to identify where that information can be found</li>
+<li class="C199"> How to devise a strategy to track how well the ITAM team is doing in their research</li>
+</ul>
+</section>
+<section>
+<h3 class="head3"><strong>Asset Record Versus Configuration Item</strong></h3>
+<p class="noindent">This is a good point to examine the similarities and differences between “asset records” and “configuration items,” both of which play an important <span id="page_60" role="doc-pagebreak" aria-label="page 60" />role in ensuring the accuracy and completeness of your CMDB, and consequently, your DbIQ.</p>
+<p class="indent">Since the introduction of the concept back in the late 1980s, the difference between the two, the information each carries, and their respective purposes has never been made clear. Worse, CMDB and Asset MDR toolmakers will go their own way in organizing their databases and record sets, and may not even respect any differentiation at all.</p>
+<p class="indent">For the purposes of <em>The Pragmatic ITAM Method</em>, this section will attempt to make a clear delineation between the two concepts. In the end, we will see how their interplay will drive the future state of CMDB usefulness.</p>
+<section>
+<h4 class="head4"><strong><em>Key Definitions</em></strong></h4>
+<p class="noindent">According to ITIL, an asset is simply “any resource or capability.” <em>The Pragmatic ITAM Method</em> expands on this definition: an asset is any duly-purchased resource or capability intended to be used to further the organization’s information technology goals.</p>
+<p class="indent">Individual attributes of the asset will be entered into the asset record and all of the asset records will be rolled up into a specific managed data repository (MDR) called an asset register (in ITIL terms) or Asset MDR (in <em>The Pragmatic ITAM Method</em> terms).</p>
+<p class="indent">A configuration item (CI) in ITIL-speak is “any component or other service asset that needs to be managed in order to deliver an IT service.” <em>The Pragmatic ITAM Method</em> will not deviate far from this definition since it’s workable for our purposes. Individual attributes of the CI will be entered into the configuration record, and all of the CI records will be rolled up into the configuration management database (CMDB).</p>
+<p class="indent">On their face, these definitions do not provide any distinguishing details to determine one from the other. Swap the words “asset” for “configuration item” and you have the same thing. In fact, there are CMDBs in the market that actively avoid the distinction, and place all the asset and CI attributes into one record, and all those records into one table.</p>
+<p class="indent">So why bother with the distinction at all? Because there is a distinction in the individual attributes carried within each record. And knowing the purpose of those attributes will make the distinction clear.</p>
+</section>
+<section>
+<h4 class="head4"><strong><em><span id="page_61" role="doc-pagebreak" aria-label="page 61" />Purpose of the Asset Record</em></strong></h4>
+<p class="noindent">The attributes stored on an asset record should have three characteristics:</p>
+<ol class="ollist"><li class="C199"> The attributes should be unique to the asset itself and found nowhere else in the CMDB/MDR system.</li>
+<li class="C199"> The information should be static and not expected to change drastically during the asset’s lifespan.</li>
+<li class="C199"> The information should be delivered by a source with a high primacy of evidence.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_80" id="id_79" role="doc-noteref">1</a></span></li>
+</ol>
+<p class="indent">The concept of uniqueness is simply that these attributes do not appear in any other data table aside from the asset record. Attributes like serial numbers, make and model, CPU make and model, installed RAM, and video card should be expected to be found only in the asset record. If any other system or report requires these attributes, that system should be querying the asset records to retrieve, tally, sort, join, and so on.</p>
+<p class="indent">These same asset attributes demonstrate a static nature. Laptops do not suddenly turn into server-class hardware. Serial numbers do not alter while in the field. Power supply ratings do not magically increase or decrease on their own. Network switches do not grow more ports while sitting in their racks overnight. Asset record attributes will trend toward set and forget; where the information is entered into the record fields once and will never be moved again. In fact, one could almost insist that the only attribute flag that will ever change during the asset’s lifetime would be the asset lifecycle flag.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_78" id="id_77" role="doc-noteref">2</a></span></p>
+</section>
+<section>
+<h4 class="head4"><strong><em><span id="page_62" role="doc-pagebreak" aria-label="page 62" />Purpose of the Configuration Item</em></strong></h4>
+<p class="noindent">CI attributes possess the mirror characteristics as their asset record relatives. CI attributes should be expected to change over time and not remain static: think purpose flags (development, production, backup), location and department details, IP addresses and DNS names, and assigned users. These attributes are not unique and are managed by other tables or services that make up the CMDB architecture itself (like Identity and Access Management services, Network Operations services, and Procurement systems). Categorically speaking, then, CIs should not be considered themselves to have a high primacy of evidence, but should point to systems (or other managed data repositories) that do.</p>
+<p class="indent">In their defense, configuration items describe more than just assets. CIs are all the things and services that make up what the IT department delivers to the business. A good CI will focus on the relations, joins, and breadcrumbs that link the disparate system schema and retrieve key information necessary for the CMDB as a whole to report on the computing environment effectively.</p>
+<p class="indent">Furthermore, CIs make it easier to build, report, and identify overarching issues, opportunities, and strategies on which the IT department can capitalize. Because of their relational database nature, they can easily encapsulate information from seemingly unrelated sources that wouldn’t ordinarily exchange information and display it centrally.</p>
+<p class="indent">CI attributes describe relationships between separate systems, so it should be expected that some asset record attributes would move over to CI attributes. <em>The Pragmatic ITAM Method</em> prescribes that all the new and replatforming initiatives always start with IT asset management. In the beginning, there may be no other place to house attributes than on an asset record. As the CMDB system expands and matures—and communicates with more data repositories—what was unique, static, and low on the primacy of evidence scale should be replaced with CI references. For example, procurement information (PO and invoice numbers, dates, etc.) might start off as asset record attributes, but once the centralized procurement system begins communicating with the CMDB/Asset MDR, they should appear as CI attributes. The old data in the old asset records can be ignored in favor of the higher primacy of evidence coming directly from Procurement.</p>
+<p class="indent"><span id="page_63" role="doc-pagebreak" aria-label="page 63" />At the end of this exercise, everyone should be in agreement that the difference between an asset record and a configuration item is not that great. They should be considered two sides of the same coin: one containing the unique and static characteristics of a duly-purchased item used to create the computing environment, and the other joining and relating that information to other service delivery tools that make up the IT service management system.</p>
+</section>
+<section>
+<h4 class="head4"><strong><em>The Two-Sided Coin Metaphor in Practice</em></strong></h4>
+<p class="noindent">Does this coin metaphor really add to the understanding of the CMDB/ Asset MDR and the computing environment it should be modeling?</p>
+<p class="indent">Let’s examine a couple of scenarios real-life IT asset managers will face.</p>
+</section>
+<section>
+<h4 class="head4">Hardware Assets</h4>
+<p class="noindent">Hardware assets easily fit within our coin metaphor, and why shouldn’t they? One can imagine our ancient Sumerian scribe would feel quite comfortable recording the physical attributes of a modern desktop computer on one side of his clay tablet, and all the systems that computer communicates with on the other.</p>
+<p class="indent">But ownership has degrees, and many organizations will rent or lease computers, onsite servers, storage, and network security devices. Should ITAM teams track and manage leased and rented equipment?</p>
+<p class="indent"><em>The Pragmatic ITAM Method</em> says yes, for three reasons:</p>
+<ol class="ollist"><li class="C199"> These devices are part of the physical makeup of the corporate computing environment, and changes made to them will have an effect on related CIs.</li>
+<li class="C199"> Lessees are legally obligated to treat the leased or rented equipment with the same duty of care as they would their own property.</li>
+<li class="C199"> At the end of the term, the leased or rented equipment will need to be replaced, and financial penalties will be incurred for equipment damaged, lost, or stolen. That financial impact will need to be tracked and tallied, and ITAM is the team with the tools and experience necessary to do so.</li>
+</ol>
+</section>
+<section>
+<h4 class="head4"><span id="page_64" role="doc-pagebreak" aria-label="page 64" />Software Assets</h4>
+<p class="noindent">Software assets are trickier and could make our inner ancient Sumerian scribe panic. With software, is there something you can point to, with unique and static attributes and a high primacy of evidence for any other CIs attempting to reference it?</p>
+<p class="indent">Yes. It’s the use right.</p>
+<p class="indent">A use right is the legal right to use, access, or implement another person’s intellectual property for your own benefit. With that use right, there will be other attributes that will have no other place to be recorded than in an asset record. Characteristics like upgrade/downgrade rights, warranty end dates, localization rights, and so on., could be expected to be tracked on the asset record. For simplicity’s sake, the transaction quantity of use rights in a single purchase could be recorded on one asset record, instead of individual asset records for each use right within the purchase. The CI for the software assets would contain the calculations necessary to compare the sum total of the use rights with the software installations (also CIs) that reference the physical location of the software in question.</p>
+<p class="indent">It could be argued that a software asset record violates the “uniqueness” requirement and should really be a software configuration item in very large and mature CMDBs. Software asset records cannot calculate software license positions, as that would violate the “static” requirement for asset record attributes, so that information must be kept on a software CI. The use right quantity will be found within the Procurement system, and the ancillary use right details will be recorded within the Contracts system. Information from those two systems ought to go to a software CI for all the license position calculations and generate the same results.</p>
+<p class="indent">The <em>The Pragmatic ITAM Method</em> answer is that the Procurement system does not describe actual things, but merely records the contractual transactions between buyer and seller. There still needs to be something to represent what has actually been passed between buyer and seller, even if it is a made up “straw man” representing a concept. ITAM’s purpose is to track such “things,” whereas Procurement does not.</p>
+<p class="indent"><span id="page_65" role="doc-pagebreak" aria-label="page 65" />Ask yourself, does Procurement have any concern where a chair is placed after it is delivered? Or a laptop? Or a server rack? Not usually. But ITAM does. And just as there are records for real-world items, then the same should go for ephemeral items like use rights.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_82" id="id_81" role="doc-noteref">3</a></span> Therefore, a software asset record is necessary.</p>
+</section>
+<section>
+<h4 class="head4">Virtual and Service Assets</h4>
+<p class="noindent">Virtual Assets are colloquially defined as virtualized desktop instances (VDIs) and operating system environments (OSEs) that exist within a shared pool of hardware resources. These shared resources can be a single physical server box (also called a “host”), or a cluster of such servers working together as a “farm.”</p>
+<p class="indent">Service Assets are VDIs and OSEs that exist on shared hardware provided by a cloud-based subscription service. Think Amazon Web Service (AWS), Microsoft’s Azure, or Oracle Cloud.</p>
+<p class="indent">Let us be clear about exactly why this scenario is different from the Hardware Assets and Software Assets examined previously. Obviously, the servers that provide the hardware resources should have their respective asset record describing their individual attributes. Also obvious is that the software use rights these servers will consume should have asset records as well. The question is the OSEs and VDIs themselves: should they have an asset record as well as their configuration item?</p>
+<p class="indent"><em>The Pragmatic ITAM Method</em> answer is yes. Each discrete VDI and OSE will still possess unique and static attributes that will need to be recorded somewhere. These records can then be referenced by the hardware <span id="page_66" role="doc-pagebreak" aria-label="page 66" />and software CIs describing their interaction with the physical item or software use rights. Furthermore, treating both physical and virtual/ service assets the same will make asset reporting much easier and more consistent.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_84" id="id_83" role="doc-noteref">4</a></span></p>
+</section>
+<section>
+<h4 class="head4">Bring Your Own Device (BYOD)</h4>
+<p class="noindent">In the early days of microcomputing (circa the 1970s and 80s), only businesses could afford cutting edge computing equipment. Few employees had personal computers of their own at home and the ones on the market were not what you would call portable. Even then, when given the chance, employees would usually buy a system that matched or mirrored the one sitting at their office desk. It was businesses that dictated what systems would be used and what software would be run with the end users having little to no say in the matter. As time and technology progressed, the target market shifted away from business to consumer and home electronics. The 2000s introduced laptops with the same power (and almost the same price point) as desktops, as well as Personal Digital Assistants (PDAs) like the Palm Pilot and Dell Axim, and eventually smartphones like the Apple iPhone. End users were now adopting the latest and greatest computing technology for their personal use much faster than corporate IT departments could keep up.</p>
+<p class="indent">The concept of bring your own device (BYOD) was invented to keep the peace between tech-savvy end users and the corporate IT department. Users could use their own, personally purchased equipment on corporate-provided networks and corporate-owned software. This created an <span id="page_67" role="doc-pagebreak" aria-label="page 67" />interesting conundrum for IT asset managers: how do we effectively manage corporate-owned use rights and data on devices that are not owned by the business?</p>
+<p class="indent">Most teams will not generate asset records for such devices, relying solely on the hardware CI that may be generated by an occasional discovery scan or secondary source. <em>The Pragmatic ITAM Method</em> agrees, for no other reason than only corporate assets should be recorded within the Asset MDR. Furthermore, licensing rules and technology have caught up with this demand. Most BYOD licensing is now user-based, meaning the licensing travels with the user and the device they are immediately using, and data is not stored on a BYOD device, but merely displayed on the screen. Both feature trends make BYOD much less of a headache for IT Security teams as well. Should a user lose a device, licenses and data connections can be terminated from the corporate side.</p>
+</section>
+</section>
+<section>
+<h3 class="head3"><strong>Identifying Data Customers and Critical Fields</strong></h3>
+<p class="noindent">There are only two questions driving our activity in this phase:</p>
+<ol class="ollist"><li class="C199"> Who is asking for ITAM information?</li>
+<li class="C199"> What ITAM information are they asking for?</li>
+</ol>
+<p class="indent">Earlier in this book, we identified IT Security as one data customer. ITSec is keenly interested in how well their vulnerability scanning tools are penetrating the environment. ITAM is in the best position to report on that data since ITAM needs to know its SSoT is penetrating the same environment. IT Service Management (ITSM) is another data customer discussed earlier in this book, since ITSM requires verified user and Asset Lifecycle data to efficiently deliver their services. IT Finance (ITFin) is a third, as they will be interested in the relationship between consumed and unconsumed assets in their quest to maximize ROI and minimize TCO.</p>
+<p class="indent">These departments are among the easiest to communicate and collaborate with because the discovery process often involves the ITAM <span id="page_68" role="doc-pagebreak" aria-label="page 68" />team asking these very same departments questions and probing them for answers. By relaying back verifiably accurate data that helps them, a mutually beneficial relationship can flourish.</p>
+<p class="indent">We need to examine what types of data customers we are dealing with because their needs will determine our critical fields.</p>
+<p class="indent">ITSec, ITSM and ITFin are examples of <em>internal</em> data customers we need to consider.</p>
+<p class="indent">Software publishers and the license auditors they employ are <em>external</em> data customers. Publishers and auditors are outside of your organization and their interests are separate from your organization’s interests. Maybe parallel, like a good service provider should be, but let’s not kid ourselves.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_88" id="id_87" role="doc-noteref">5</a></span></p>
+<p class="indent">Because publishers and auditors are outside of your organization, you cannot just call them up and ask them about their audit details to find out what data they need from you. (As any veteran ITAM expert will tell you, that will instantly trigger an audit!) The good news is, these data customers have already told you exactly what details they will expect from you should an audit occur (and one will eventually). Those details are buried within the master agreements (MAs), end-user license agreements (EULAs), volume license agreements (VLAs), and other underpinning documentation.</p>
+<p class="indent">MAs, EULAs, and VLAs are legally binding contracts describing the relationship between the software publisher and the software user. Somewhere in them, the ITAM team will find language describing the nature of the use rights granted to your organization by the publisher. Two of the most common use licenses (see <a href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_184">Figure 5.1</a> and <a href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_185">Figure 5.2</a> for example text) are user-based licensing and computer-based licensing or device licensing.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_86" id="id_85" role="doc-noteref">6</a></span></p>
+<section>
+<h4 class="head4"><strong><em><span id="page_69" role="doc-pagebreak" aria-label="page 69" />User-Based License</em></strong></h4>
+<p class="figure"><a id="id_184" /></p>
+<p class="figcaption"><strong><em>Figure 5.1 Sample text from a volume license agreement, describing user-based licensing</em></strong></p>
+</section>
+<section>
+<h4 class="head4"><strong><em>Device-Based License</em></strong></h4>
+<p class="figure"><a id="id_185" /></p>
+<p class="figcaption"><strong><em>Figure 5.2 Sample text from a volume license agreement, describing device-based licensing</em></strong></p>
+<p class="indent"><span id="page_70" role="doc-pagebreak" aria-label="page 70" />For these two examples, what kinds of critical data do we need to collect? For the user licenses, the auditor will ask for the <strong>user names</strong> (1st critical field) on each <strong>computer</strong> (2nd critical field) where their company’s (3rd critical field, <strong>publisher name</strong>) software (4th critical field, <strong>software name</strong>) is installed.</p>
+<p class="indent">For the device licenses, the list is nearly the same apart from the absence of any mention of who is using the computer. In the case of device licenses, the publisher is only concerned about the count of computers with the software installed.</p>
+<p class="indent">This overlap of requirements is not accidental, and can be used to the ITAM team’s advantage. Software publishers and auditors have no quarrels with sharing information, strategies, and techniques between themselves. Publishers will stick to the same scheme throughout their product’s sellable life. Also, smaller publishers will usually adopt whatever licensing scheme the larger firms use (think Microsoft, Adobe, Oracle, IBM, etc.). So much so that experienced ITAM professionals can almost recite the most popular data fields necessary for responding to audit requests from memory.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_90" id="id_89" role="doc-noteref">7</a></span></p>
+</section>
+</section>
+<section>
+<h3 class="head3"><strong>Calculating the Database Integrity Quotient (DbIQ)</strong></h3>
+<p class="noindent">We now have a list of the data points necessary for ITAM to be successful, to both internal and external customers. Some of that data is coming into the CMDB/Asset MDR automatically (as is the case with the SSoT) and some will be entered in by hand (as is probably the case with the software license details). What is needed now is a measure that will track how many of these data points are not yet known, and how much progress the ITAM team is making in learning them. For that, we turn to the Database Integrity Quotient (DbIQ).</p>
+<p class="indent">“Database Integrity,” for the purposes of <em>The Pragmatic ITAM Method</em>, simply implies we are looking at how complete a database’s dataset is. A quotient is merely a ratio between two numbers: a numerator and a denominator. For our purposes, the denominator will be the total number of critical fields within our database, based on what our specific data customers need. The numerator will be the count of asset or CI records containing data in those fields. <a href="12_Chapter_5_Starting_The_Pragmatic.xhtml#page_71">Figure 5.3</a> lays it out as simple formula. This quotient can be multiplied by 100 and expressed as a percentage.</p>
+<p class="figure"><span id="page_71" role="doc-pagebreak" aria-label="page 71" /></p>
+<p class="figcaption"><strong><em>Figure 5.3 Simple formula for creating a quotient</em></strong></p>
+<p class="figure"><a id="id_186" /></p>
+<p class="figcaption"><strong><em>Figure 5.4 An example of a trendline graphic, showing steady improvement of the DbIQ over time</em></strong></p>
+<p class="indent">The percentage of completeness can be measured at regular intervals to give a visual representation of the ITAM team’s progress over time. Plotting these intervals should produce a trend line graph pointing up, like in <a href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_186">Figure 5.4</a>.</p>
+<p class="indent">Every CMDB/Asset MDR records its critical asset information differently. In order for the DbIQ to have meaning, ITAM teams and their leadership need to have a clear understanding of how their CMDB/Asset MDR places information into its tables. For example, purchase order and invoice information are required fields. Some solution providers treat <span id="page_72" role="doc-pagebreak" aria-label="page 72" />these fields as part of the asset record itself while others keep the information in another table for their procurement services, then relate the information back to the asset record. That situation sets the possibility of the procurement table and the asset table not having the same values for the DbIQ calculation, resulting in confusing and divergent DbIQ metrics. While your team may not be able to change how your specific solution provider handles this kind of information, you can make sure they are aware of how it works in regards to this kind of information and can easily troubleshoot if there is a discrepancy.</p>
+</section>
+<section>
+<h3 class="head3"><strong>Responding to the Database Integrity Quotient (DbIQ)</strong></h3>
+<p class="noindent">The ideal is for the DbIQ to reach 100 percent, where every asset record within the CMDB/MDR has every critical field filled in. Like all ideals, we should expect the DbIQ to fall short.<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_92" id="id_91" role="doc-noteref">8</a></span> The usefulness of the DbIQ, then, is in the trending; how close can we get to that ideal 100 percent over time?</p>
+<p class="indent">For IT leadership, so long as the DbIQ continues to trend toward 100 percent, that demonstrates that more data is being added to the CMDB and therefore, you are getting more trustworthy dashboard outputs. Any deviation from that trend should have an explanation associated with it. Potential causes of a deviation could be any number of things: business acquisition and divestiture activities, large procurements not following the prescribed workflow, data connections between the source and the CMDB/MDR going down, and so on.</p>
+<p class="indent">For the ITAM team, the DbIQ will point them to where knowledge gaps exist. The ITAM team should be examining which critical fields are usually missing on the asset records and either:</p>
+<ol class="ollist"><li class="C199"> spend the time to enter that information manually or</li>
+<li class="C199"> invest the resources to have that information automatically populated from the trusted source.</li>
+</ol>
+<p class="indent"><span id="page_73" role="doc-pagebreak" aria-label="page 73" />Do not discount the value of asking vendors or value-added resellers (VARs) to add more information to their advanced shipping notices, or software distributors to ensure software title, stock-keeping unit (SKU) and volume license contract number are included in their license management portal.</p>
+<p class="indent">Although this very chapter warned you against asking publishers for details on their licensing agreements and other data requirements mere paragraphs ago, these requests can be couched in such a way as they will not trigger an audit. In this case, you’re not asking what they need from you (e.g., what data will be requested in an audit), you are asking that they provide you with more data for your own record keeping.</p>
+<section>
+<h4 class="head4"><strong><em>Critical Success Factors</em></strong></h4>
+<p class="nulist2"><strong>1. How close is the DbIQ to 100 percent?</strong></p>
+<p class="noindent1">You should not expect your DbIQ to ever reach 100 percent. Rather, we want to track the trend of the DbIQ with each iteration and verify that it is moving toward 100 percent.</p>
+<p class="noindent1">Furthermore, at some point, the DbIQ improvements will shift away from direct data entry by the ITAM team (i.e., manually inputting data) to indirect, automated feeds (i.e., no human inputs needed). When this shift occurs, this CSF will become less informative, but the exception reporting (see following related KPI) becomes even more critical.</p>
+<p class="nulist2"><strong>2. What is driving any drastic changes in the DbIQ? (i.e., changes to the critical field list, changes in the computing environment, issues with underpinning sources)</strong></p>
+<p class="noindent1">Should the DBIQ suddenly trend down (e.g., away from 100 percent), especially in a significant way, the ITAM team ought to have an explanation. If there is no readily discoverable explanation, there are deeper issues with your ITAM process that must be addressed and tracked through resolution.</p>
+<p class="noindent1">Furthermore, as the overall trend plateaus close to 100 percent, the ITAM team will list out more exceptions and issues preventing continual improvement. Not only does this indicate maturity of the ITAM program, but it will begin to identify where the next round of automation efforts will have the most impact.</p>
+</section>
+<section>
+<h4 class="head4"><strong><em><span id="page_74" role="doc-pagebreak" aria-label="page 74" />Key Performance Indicators</em></strong></h4>
+<p class="nulist2"><strong>1. How many critical fields are identified?</strong></p>
+<p class="noindent1">There is not a correct number of critical fields that will be applicable for every organization. Rather, the right number for your ITAM team is the right number for your data customers.</p>
+<p class="indent">This number forms the denominator, or the bottom half, of the quotient. Any changes in this number need to be called out, along with the reasoning behind the change, because any increase or decrease in this number means something has changed in what data attributes the ITAM team needs to collect.</p>
+<p class="nulist2"><strong>2. Which critical fields are missing information, or lagging behind others?</strong></p>
+<p class="noindent1">If a field is usually populated automatically with data from another discovery source, the sudden disappearance of that data signals a problem with that automation.</p>
+<p class="indent">If a field is hand-entered after research by the ITAM team, lagging data entry could be a sign of trouble beneath the surface. The team could be getting pulled away from this project to concentrate on another matter (responding to an audit, assisting with a new merger &amp; acquisition, etc.) It could also mean the ITAM team is having trouble accessing the underpinning documents containing the data they seek. In either case, leadership should be prepared to step in and remove whatever roadblocks are preventing these data attributes from getting into the CMDB/Asset MDR.</p>
+<p class="nulist2"><strong>3. How many exceptions exist that prevent data from reaching these critical fields?</strong></p>
+<p class="noindent1">At the beginning of the DbIQ reporting, there will be a long list of explanations and challenges (possibly even a few excuses) as to why data is missing. It stands to reason that as the ITAM team works through them, the number of explanations and challenges preventing them from completely filling out all the required data attributes should trend downward. Anything new suddenly challenging them or throwing them off their upward trajectory should be a signal for concern by leadership and maybe a need for their intervention to clear the underlying issue.</p>
+</section>
+</section>
+<section>
+<h3 class="head3"><strong><em><span id="page_75" role="doc-pagebreak" aria-label="page 75" />Starting</em> The Pragmatic ITAM Method: <em>Review</em></strong></h3>
+<p class="noindent">You have made it halfway through the book. By now you should have a firm grasp on the basics of <em>The Pragmatic ITAM Method</em> and should be starting to put together your own ideas as to how the effective application of this methodology will have a positive impact on your business goals.</p>
+<p class="indent">There has been a lot to digest in the previous three chapters, so we are going to take a moment here to review the most salient points we covered and tie them back to the central tenets of <em>The Pragmatic ITAM Method</em> as well as the core philosophical underpinnings we first explored at the beginning of the book.</p>
+<p class="indent">Let’s start by reviewing the central tenets of <em>The Pragmatic ITAM Method</em>, which are:</p>
+<ol class="ollist"><li class="C199"> Knowledge of the problem inherently changes the nature of the problem</li>
+<li class="C199"> She with the best documentation wins</li>
+<li class="C199"> Work smarter, not harder</li>
+<li class="C199"> Trust, but verify</li>
+<li class="C199"> Asset lifecycle management requires rigor</li>
+<li class="C199"> Process is a means to an end, and is not an end itself</li>
+</ol>
+<p class="indent">These tenets form the basis of <em>The Pragmatic ITAM Method</em> and as you start to internalize them, they should aid you in developing (or improving) your own ITAM program over time.</p>
+<section>
+<h4 class="head4"><strong><em>Phase One and the Discovery Tool Alignment (DTA) Report</em></strong></h4>
+<p class="noindent">In the first part of this chapter, we discussed how to create your Discovery Tool Alignment report, which will help you to understand which data sources you need to use in tandem in order to get a complete picture of your computing environment.</p>
+<p class="indent">In the ISO/IEC 19770 guidelines, Tier One maturity of an ITAM program requires “trustworthy data,” which is one way to describe this data picture you’re creating.</p>
+<p class="indent">We can easily tie this back to Descartes, who posited that <em>things exist because they interact with other things</em>. The DTA report graphically presents where your discovery and management tools agree and disagree, based on <span id="page_76" role="doc-pagebreak" aria-label="page 76" />how your existing assets are interacting with one another and with your discovery tools. It identifies exactly which devices the ITAM manager (or team) needs to focus their inventory and research activities on and also predicts what kind of result further ITAM inventory activity and research will find.</p>
+<p class="indent">How does this process relate back to the central tenets of <em>The Pragmatic ITAM Method</em>?</p>
+<ol class="ollist"><li class="C199"> Knowledge of the problem inherently changes the nature of the problem Once you know which of your discovery sources are most useful as well as where you have shortfalls, you can focus your attention and energy much more efficiently.</li>
+<li class="C199"> Trust but verify<br />
+Each discovery source bills itself as reliable, but only by using multiple sources and finding alignment can you really trust the data you receive.</li>
+</ol>
+</section>
+<section>
+<h4 class="head4"><strong><em>Phase Two and the ITAM Matrix Report</em></strong></h4>
+<p class="noindent">In the second part of this chapter, we introduced the ITAM Matrix Report, another essential way to organize and display your ITAM data.</p>
+<p class="indent">ISO/IEC 19770 guidelines indicated that Tier Two maturity of an ITAM program requires “lifecycle integration” for your IT assets, allowing the business to achieve greater efficiency and cost-effectiveness. Life-cycle integration means being able to accurately apply lifecycle tags to your assets so you know, for certain, what state they are in and with which assets you need to be concerned.</p>
+<p class="indent">Earlier, we learned from Pascal how to leverage data to drive decision making. The ITAM Matrix Report allows us to take our lifecycle data and turn it into an easily readable status report of all our existing assets, then use that data to make informed decisions.</p>
+<p class="indent">The ITAM Matrix Report also:</p>
+<ul class="unlist"><li class="C261"> Provides the basis for automating asset lifecycle assignation and improving CMDB/Asset MDR accuracy</li>
+<li class="C261"><span id="page_77" role="doc-pagebreak" aria-label="page 77" /> Highlights unexpected changes in the computing environment so the ITAM manager (or team) can address</li>
+<li class="C261"> Over time, lends transparency as to the measurable impact of <em>The Pragmatic ITAM Method</em></li>
+</ul>
+<p class="indent">In this section of the book, we can see fully represented these tenets of <em>The Pragmatic ITAM Method:</em></p>
+<p class="P65">1. Asset lifecycle management requires rigor</p>
+<p class="noindent1">This one is fairly self-explanatory. Creating the ITAM Matrix Report means assigning lifecycle flags to your assets. To engage in this process successfully requires rigorous attention to detail.</p>
+<p class="P65">2. Process is a means to an end, not an end itself</p>
+<p class="noindent1">The process of creating the ITAM Matrix Report ends with a fully realized record of your existing assets. Getting to this end report in a specifically directed way is not required for maximum usefulness of said report.</p>
+</section>
+<section>
+<h4 class="head4"><strong><em>Phase Three and the Database Integrity Quotient (DbIQ) Report</em></strong></h4>
+<p class="noindent">In the final part of this chapter, we covered the Database Integrity Quotient (DbIQ) Report and how this level of data collection opens up opportunities for further ITAM program optimization, resulting in potential cost savings as well as important available data in the case of a software license audit.</p>
+<p class="indent">Indeed, the ISO/IEC 19770 guidelines for Tier Three ITAM maturity expects “optimization” by leveraging the results from the previous tiers to drive more efficient and effective asset management processes.</p>
+<p class="indent">We can easily relate this back to our friend Socrates, who taught us to expect our understanding of a given situation to improve over time, as we gain access to more information. The DbIQ report can be used as an <span id="page_78" role="doc-pagebreak" aria-label="page 78" />indicator of how effective the ITAM manager (or team) is in locating the necessary data attributes to:</p>
+<ul class="unlist"><li class="C199"> Accurately measure software license usage and consumption</li>
+<li class="C199"> Correctly answer reporting requests from data customers (including software license auditors)</li>
+<li class="C199"> Identify license audit risks and reallocation opportunities to avoid un-budgeted penalties and reduce budgeted expenditures</li>
+</ul>
+<p class="indent">The tenets represented in this phase of <em>The Pragmatic ITAM Method</em> process are:</p>
+<p class="nulist2">1. Work smarter, not harder</p>
+<p class="noindent1">The DbIQ can help drastically narrow the focus of the ITAM team. The DbIQ can also work as an early warning system because if it starts to trend toward less reliability, they will know immediately if something is wrong without having to constantly review all the available data.</p>
+<p class="nulist2">2. She with the best documentation wins</p>
+<p class="noindent1">Your DbIQ is proof positive that the data you have collected is inarguably accurate. It is this proof that will be the nail in the coffin of the next auditor that comes looking for errors.</p>
+</section>
+<section>
+<h4 class="head4"><strong><em>What All This Means</em></strong></h4>
+<p class="noindent">We can expect to see a few key results from going through this three-phase process:</p>
+<ol class="ollist"><li class="C199"> The CMDB’s data becomes more accurate, reliable, and trustworthy, which will promote further automation and adoption.</li>
+<li class="C199"> The CMDB/Asset MDR reporting becomes the source for data-supporting business decisions, including accurate budgeting, consumption, purchasing and audit defense.</li>
+<li class="C199"> The CEO, CIO or CFO who owns <em>The Pragmatic ITAM Method</em> process is venerated as a rock star!<span class="sup"><a epub:type="noteref" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_94" id="id_93" role="doc-noteref">9</a></span></li>
+</ol>
+</section>
+<section>
+<h4 class="head4"><strong><em><span id="page_79" role="doc-pagebreak" aria-label="page 79" />Looking Ahead</em></strong></h4>
+<p class="noindent">In the second half of this book, you can expect to find:</p>
+<ul class="unlist"><li class="C199"> Recommendations for maintaining the new precision and usefulness of the CMDB/Asset MDR</li>
+<li class="C199"> Guidelines for how to craft relevant corporate policies, standards, and processes</li>
+<li class="C199"> How to locate, hire, and train the right employees to become successful ITAM managers and team members.</li>
+<li class="C199"> Predictions on how ITAM will evolve in the future and ­eventually end.</li>
+</ul>
+<hr />
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_79" id="id_80" role="doc-backlink">1</a></span> The concept of primacy of evidence—that data worthiness is dependent upon the proximity of the source to the subject—is discussed earlier in this book.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_77" id="id_78" role="doc-backlink">2</a></span> Some assets do feature upgradeable components: CPUs, graphics cards, memory, onboard storage, et cetera. It is true that these components could be altered from the original buildout, and thus, require a normally static field to undergo a change. ITIL anticipates this, defining such attributes as <em>component CIs</em>. Whether or not a CMDB/MDR needs to track their <em>component CIs</em> to this level really depends upon how frequently such component upgrades occur and if the extra time and expense to track these components offers any benefit. But as information technology equipment becomes more commoditized and whole system swaps are the <em>de rigueur</em> solution for component failure, component change tracking becomes unneeded.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_81" id="id_82" role="doc-backlink">3</a></span> Some could accuse me of using possibly spurious logic to accomplish an agenda. In my experience, using all sorts of Asset MDRs, the ones that support their license calculations with use right asset records are more accurate and easier to understand than those that infer with CI links. In my defense, I offer up the same logical reasoning of the ancient Chinese cosmologists:<br />
+When asked what supports the turtle that supports the turtle that supports the four elephants who support the entire world on their backs, they responded, “It is turtles all the way down, and it is impolite to ask what lays beyond.”</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_83" id="id_84" role="doc-backlink">4</a></span> I will acquiesce on one point when it comes to Virtual and Service asset records. The ease at which these services can spin up and spin down VDIs and OSEs make them very attractive for development and proof-of-concept work. Granted, these servers tend to have notoriously short half-lives, and most publishers grant license exemptions to POC and DEV environments. I leave it up to the discretion of the individual asset manager if there should or should not be asset records.<br />
+Don’t like that answer? “Turtles,” I say.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_87" id="id_88" role="doc-backlink">5</a></span> Cerno Professional Services published a damning review of the relationships between the Big Four accounting firms and their software publisher clients. The results can be found in “Sleeping with the Enemy: How Major Audit Firms are Pursuing their own Clients” by Robin Fry (2018).</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_85" id="id_86" role="doc-backlink">6</a></span> A more detailed discussion of use rights, IP protections, enforcement schemes, and the like will occur later in this book.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_89" id="id_90" role="doc-backlink">7</a></span> The chart in Appendix A, Common Critical Fields, lists the usual suspects with a short reasoning as to where the data fields become necessary.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_91" id="id_92" role="doc-backlink">8</a></span> NPR’s <em>Prairie Home Companion</em> would sign off their “News from Lake Wobegon” skit with a friendly “Well, that’s the news from Lake Wobegon, where all the women are strong, all the men are good-looking, and all the children are above average.”</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="12_Chapter_5_Starting_The_Pragmatic.xhtml#id_93" id="id_94" role="doc-backlink">9</a></span> The counterpoint is Molly Shannon’s <em>Saturday Night Live</em> character, Mary Katherine Ghallagher, and her “Superstar!” catchphrase.</p>
+</section>
+</section>
+</section>
+</section>
+</body></html>

@@ -1,0 +1,495 @@
+﻿@* <h4>Tag Mapping</h4>
+<table class="table table-bordered" id="tagMappingTable">
+    <thead>
+        <tr>
+            <th>Source Tag</th>
+            <th>Mapped Tag</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="tag-map-row'">
+            <td class="source-tag"></td>
+            <td> ****** *@
+
+                @* <div id="tagSelectContainer"></div> *@
+@*             </td>
+        </tr> ****** *@
+
+@*         <tr>
+            <td>span.em</td>
+            <td>
+                <div id="tagSelectContainer"></div>
+            </td>
+        </tr> *@
+@*     </tbody>
+</table>**** *@
+<div class="app-body">
+    <!-- Mapping Panel (hidden initially) -->
+    <div id="mappingPanel">
+
+        <h5>Tag Mapping</h5>
+
+@*         <div class="global-option">
+            <label>
+                <input type="checkbox" id="applyGlobal">
+                Apply globally (all files)
+            </label>
+        </div>
+
+        <div id="mappingList" class="mapping-list">
+            <!-- rows injected by JS -->
+        </div> *@
+
+        <div class="mapping-table-wrapper">
+            <table id="tagMappingTable" class="table table-sm">
+                 <thead>
+                    <tr>
+                        <th class="source-col">Source Tag</th>
+                        <th class="mapped-col">Mapped Tag</th>
+                    </tr>
+                </thead> 
+                <tbody></tbody>
+            </table>
+        </div>
+
+
+@*         <div id="fileSelectPanel" class="file-panel">
+            <h5>Select XHTML files</h5>
+
+            <div class="grpfile-list">
+                <!-- checkboxes injected here -->
+            </div>
+
+            <div class="panel-footer">
+                <button class="btn btn-primary" onclick="confirmGroupMapping()">OK</button>
+                <button class="btn btn-secondary" onclick="closeFilePanel()">Cancel</button>
+            </div>
+        </div> *@
+
+        <div id="confirmOverlay" class="confirm-overlay hidden">
+            <div class="confirm-box">
+                <p>
+                    This will apply the mapping to all files.<br>
+                    Do you want to continue?
+                </p>
+
+                <div class="confirm-actions">
+                    <button class="btn btn-primary" id="confirmOk">OK</button>
+                    <button class="btn btn-secondary" id="confirmCancel">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div style="margin-top:5px">
+            <button class="btn btn-primary w-40" onclick="applyTagMapping()">
+                Apply Mapping
+            </button><span>&emsp;</span>
+            <button class="btn btn-primary w-40" onclick="applyGroupMapping()">
+                Apply Group Mapping
+            </button><span>&emsp;</span>
+            <label>
+                <input type="checkbox" id="enableHighlightOption">
+                Highlights
+            </label>
+        </div>
+    </div>
+    <div id="parentTagModal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <h5>Select Parent Tag</h5>
+
+            <select id="parentTagSelect">
+                <option value="header">header</option>
+                <option value="section">section</option>
+                <option value="aside">aside</option>
+                <option value="nav">nav</option>
+                <option value="div">div</option>
+            </select>
+
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="parentOk">OK</button>
+                <button class="btn btn-secondary" id="parentCancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <div id="overlaymap" onclick="closePanel()"></div>
+</div>
+<div class="mapping-actions">
+    <button class="btn btn-primary" id="clearhighlights" onclick="clearAllPreviewMappings()">Clear Highlights</button>
+    @* <button class="btn btn-primary" id="btnSetParent">Set Parent Tag</button> *@
+    @*     <button class="btn btn-primary" onclick="openPanel()">Add/Remove Tag</button><span>&emsp;</span> *@
+    <div id="overlay" onclick="closePanel()"></div>
+    <div id="rightPanel"></div>
+
+@*     <button class="btn btn-primary" onclick="startMapping()">
+        Start Mapping
+    </button><span>&emsp;</span> *@
+</div>
+<div id="downloadtoast" class="downloadtoast"></div>
+<script>
+    // document.querySelectorAll('tr').forEach(row => {
+    //   const source = row.cells[0].innerText;
+    //   const select = row.querySelector('select');
+
+    //   tagOptions[source]?.forEach(tag => {
+    //     const opt = document.createElement('option');
+    //     opt.value = tag;
+    //     opt.textContent = tag;
+    //     select.appendChild(opt);
+    //   });
+    // });
+
+    // function openPanel() {
+    //     fetch('/Content/Panel')
+    //         .then(r => r.text())
+    //         .then(html => {
+    //             document.getElementById('rightPanel').innerHTML = html;
+    //             document.getElementById('rightPanel').classList.add('show');
+    //         });
+    // }
+
+</script>
+<script src="~/js/file-list.js"></script>
+<script src="~/js/tag-mapper.js"></script>
+<script src="~/js/mapping.js"></script>
+<style>
+    .option-row {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .option-row input[type="checkbox"] {
+        margin-right: 8px;
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+
+    .mapping-actions {
+        display: flex;
+        justify-content: left; /* left & right */
+        align-items: center;            /* SAME vertical line */
+        margin-top: 0px
+    }
+
+    #overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.3);
+        display: none;
+        z-index: 998;
+    }
+
+    #rightPanel {
+        position: fixed;
+        top: 0;
+        right: -600px;
+        width: 600px;
+        height: 100vh;
+        background: #fff;
+        border-left: 1px solid #ddd;
+        padding: 15px;
+        transition: right 0.3s ease;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+    }
+
+        #rightPanel.show {
+            right: 0;
+        }
+
+    #overlay.show {
+        display: block;
+    }
+
+    .side-panel ul {
+        list-style: none;
+        padding: 0;
+        flex: 1; /* take remaining space */
+        overflow-y: auto; /* ✅ scrollbar here */
+        margin: 10px 0;
+    }
+
+        .side-panel ul::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .side-panel ul::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 4px;
+        }
+
+    .side-panel li {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+    }
+
+    .app-body {
+        display: flex;
+        justify-content: flex-end; /* move button to right */
+        margin-top: 10px;
+    }
+    .mapping-title {
+        flex: 0 0 auto;
+        margin-bottom: 8px;
+    }
+
+    .mapping-table-wrapper {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    }
+
+    #mappingPanel {
+        position: fixed;
+        top: 0;
+        right: -500px;
+        width: 500px;
+        height: auto;
+        max-height: 100vh;
+        background: #fff;
+        border-left: 1px solid #ddd;
+        padding: 15px;
+        transition: right 0.3s ease;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+        #mappingPanel.show {
+        right: 0;
+        }
+
+    #overlaymap {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.3);
+        display: none;
+        z-index: 998;
+    }
+
+        #overlaymap.show {
+        display: block;
+     }
+
+     #tagMappingTable {
+        table-layout: table-row; /* IMPORTANT */
+        width: 100%;
+    }
+
+    #tagMappingTable thead th {
+    position: sticky;
+    top: 0;
+    background: #f8f9fa;
+    z-index: 2;
+    }
+
+#tagMappingTable th.source-col,
+#tagMappingTable td.source-col {
+    width: 60%;
+}
+
+#tagMappingTable th.mapped-col,
+#tagMappingTable td.mapped-col {
+    width: 40%;
+}
+
+.mapping-footer {
+    flex: 0 0 auto;
+    padding-top: 8px;
+}
+
+.downloadtoast {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    min-width: 250px;
+    padding: 12px 16px;
+    background-color: #323232;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 9999;
+}
+
+    .downloadtoast.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+.file-panel {
+    position: fixed;
+    top: 0;
+    right: -500px;
+    width: 500px;
+    height: 100vh;
+    background: #fff;
+    padding: 15px;
+    border-left: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    transition: right .3s ease;
+    z-index: 1000;
+}
+
+.file-panel.show {
+    right: 0;
+}
+
+.file-list {
+    flex: 1;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.file-list label {
+    display: block;
+    font-size: 14px;
+}
+
+.grpfile-list {
+    flex: 1;
+    overflow-y: auto;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.grpfile-list label {
+    display: block;
+    font-size: 14px;
+}
+    
+.mapping-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 10px;
+}
+
+.global-option {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.mapping-list {
+    flex: 1;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 8px;
+    background: #fafafa;
+}
+
+.mapping-row {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 6px 4px;
+    margin-bottom: 6px;
+}
+
+.mapping-info {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.mapping-info span {
+    margin-right: 10px;
+}
+
+.mapping-info .file {
+    font-weight: 600;
+}
+
+.mapping-info .tag {
+    color: #0d6efd;
+}
+
+.mapping-info .content {
+    color: #555;
+    font-style: italic;
+}
+
+.mapping-control {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mapping-control select {
+    width: 120px;
+}
+
+/* .mapping-actions {
+    padding-top: 8px;
+    text-align: right;
+} */
+
+.confirm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+}
+
+.confirm-box {
+    background: #fff;
+    padding: 20px 25px;
+    width: 360px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.confirm-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-box {
+    background: #fff;
+    padding: 20px;
+    width: 200px;
+    border-radius: 6px;
+}
+
+.hidden {
+    display: none;
+}
+
+#parentTagSelect{
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+
+/*      #tagMappingTable tr {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+    } */
+</style>

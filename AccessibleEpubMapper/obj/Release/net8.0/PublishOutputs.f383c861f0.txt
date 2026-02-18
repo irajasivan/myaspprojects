@@ -1,0 +1,7 @@
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\AccessibleEpubMapper.exe
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\AccessibleEpubMapper.dll
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\AccessibleEpubMapper.deps.json
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\AccessibleEpubMapper.runtimeconfig.json
+D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\obj\Release\net8.0\PubTmp\Out\AccessibleEpubMapper.pdb

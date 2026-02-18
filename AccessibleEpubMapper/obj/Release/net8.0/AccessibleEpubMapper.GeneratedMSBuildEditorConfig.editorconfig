@@ -1,0 +1,83 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AccessibleEpubMapper
+build_property.RootNamespace = AccessibleEpubMapper
+build_property.ProjectDir = D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Content/_ContentPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGVudFxfQ29udGVudFBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Content/_TagSelect.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGVudFxfVGFnU2VsZWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/_Editor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxfRWRpdG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/_FileList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxfRmlsZUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/_Mapping.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxfTWFwcGluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/_PDFView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxfUERGVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Epub/_Validation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXB1YlxfVmFsaWRhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myprojects/AccessibleEpubMapper/AccessibleEpubMapper/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-fgama32070

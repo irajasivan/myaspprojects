@@ -1,0 +1,34 @@
+﻿<h5 class="pdf-preview">PDF Preview</h5>
+<iframe id="pdfPreview"
+        class="pdfpreview-frame">
+</iframe>
+
+<div class="downmapping-actions">
+    <button class="btn btn-primary" onclick="downloadEpub()">
+        Download Epub
+    </button>
+</div>
+
+<style>
+    .pdfpreview-frame {
+        width: 100%;
+        height: 94%;
+        border: none;
+        background: white;
+        border: 1px solid #ddd;
+    }
+
+    .downmapping-actions {
+        display: flex;
+        justify-content: right; /* left & right */
+        align-items: center; /* SAME vertical line */
+        margin-top: 10px
+    }
+
+    .pdf-preview {
+        color: #2563eb; /* Indigo-600 */
+        font-weight: 600;
+    }
+
+</style>
+<script src="~/js/upload.js"></script>

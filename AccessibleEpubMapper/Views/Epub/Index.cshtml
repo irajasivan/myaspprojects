@@ -1,0 +1,129 @@
+﻿
+@{
+    ViewData["Title"] = "Accessible EPUB Tag Mapping";
+}
+<style>
+<link rel="stylesheet" href="~/css/base.css" />
+<link rel="stylesheet" href="~/css/editor.css" />
+<link rel="stylesheet" href="~/css/mapping.css" />
+<link rel="stylesheet" href="~/css/validation.css" />
+</style>
+
+@* <h2>Accessible EPUB Tag Mapping</h2> *@
+<div class="row">
+    <div class="col-3 filelistwidth">
+    </div>
+    <div class="col-9 previewHtmlwidth">
+        <input type="file" name="epubFile" accept=".epub" id="epubInput"/>
+        <button type="submit" onclick="uploadEpub()" class="btn btn-primary" style="margin-left:40px">Upload EPUB</button>
+
+        <div id="uploadToast" class="upload-toast">
+            <div class="spinner"></div>
+            <span id="uploadText">Uploading…</span>
+        </div>
+    </div>
+    <div class="col-9 previewPDFwidth">
+        <input type="file" name="pdfFile" accept=".pdf" id="pdfInput" />
+        <button type="submit" onclick="uploadPDF()" class="btn btn-primary" style="margin-left:40px">Upload PDF</button>
+    </div>
+</div>
+
+<hr />
+
+<div class="row">
+    <div class="col-3 filelistwidth">
+        @Html.Partial("_FileList")
+    </div>
+    <div class="col-9 previewHtmlwidth">
+        @Html.Partial("_Editor")
+        @Html.Partial("_Mapping")
+        @* @Html.Partial("_Validation") *@
+    </div>
+    <div class="col-9 previewPDFwidth">
+        @Html.Partial("_PDFView")
+    </div>
+</div>
+<div id="maptoast" class="maptoast">
+    Mapping completed successfully
+</div>
+<style>
+
+    hr{
+        margin: 0.4rem 0;
+    }
+    .input {
+        margin-top:10px;
+    }
+
+    .filelistwidth{
+        width:20%;
+    }
+    .previewHtmlwidth {
+        width:40%;
+        padding-top:7px;
+    }
+    .previewPDFwidth{
+        width: 40%;
+        padding-top: 7px;
+    }
+
+.upload-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #1f2937;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    display: none;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+    z-index: 9999;
+    font-size: 14px;
+}
+
+.spinner {
+    width: 26px;
+    height: 26px;
+    border: 3px solid #4b5563;
+    border-top: 3px solid #22c55e;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.maptoast {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    min-width: 250px;
+    padding: 12px 16px;
+    background-color: #323232;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 9999;
+}
+
+    .maptoast.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    @* <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script> *@
+    <script src="~/js/upload.js"></script>
+    <script src="~/js/tag-mapper.js"></script>
+    <script src="~/js/validator.js"></script>
+    <script src="~/js/file-list.js"></script>
+
+}

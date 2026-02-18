@@ -1,0 +1,69 @@
+﻿<h5 class="xhtml-file-heading">XHTML Files</h5>
+<div class="file-list">
+
+    <ul id="xhtmlFiles" class="list-group">
+    </ul>
+</div>
+
+<style>
+    .xhtml-file-heading {
+        color: #2563eb; /* Indigo-600 */
+        font-weight: 600;
+    }
+
+    .file-list {
+        background: #ffffff;
+        border-right: 1px solid #ddd;
+        height: 95%;
+    }
+
+        .file-list ul {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .file-list li {
+            cursor: pointer;
+        }
+
+            .file-list li.active {
+                background-color: #e9ecef;
+                font-weight: 600;
+            }
+
+    .preview-tag-label {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: translateY(-100%);
+        font-size: 11px;
+        font-family: monospace;
+        color: #fff;
+        background: #007bff;
+        padding: 1px 4px;
+        border-radius: 3px;
+        z-index: 99999;
+        pointer-events: none;
+        white-space: nowrap;
+    }
+
+    .preview-tag-wrapper {
+        position: relative;
+        outline: 1px dashed rgba(0, 123, 255, 0.4);
+    }
+
+    .file-updated {
+        background-color: #fff3cd;
+        font-weight: 600;
+        position: relative;
+    }
+
+    .file-updated::after {
+        content: "✓";
+        color: #198754;
+        position: absolute;
+        right: 8px;
+    }
+
+</style>
+

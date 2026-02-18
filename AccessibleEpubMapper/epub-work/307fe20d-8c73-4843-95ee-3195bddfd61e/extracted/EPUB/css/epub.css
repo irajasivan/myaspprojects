@@ -1,0 +1,1175 @@
+span.Smallcaps { font-variant: small-caps; }
+span.Underline { text-decoration: underline; }
+span.Overline { text-decoration: overline; }
+span.Strike { text-decoration: line-through; }
+a {
+                  color: #0033cc;
+                  text-decoration: underline;
+                  text-decoration-thickness: 1px;
+                }
+table { border-collapse: collapse; border-spacing: 0 }p.halftitle {
+
+   text-align:center;
+   margin-top:10em;
+   margin-bottom:0em;
+   font-size:170%;text-indent:0px;
+
+}p.halftitle1 {
+
+   text-align:center;
+   margin-top:2em;
+   margin-bottom:0px;
+   font-size:130%;text-indent:0px;
+
+}p.title {
+
+   text-align:center;
+   margin-top:5em;
+   margin-bottom:0em;
+   font-size:170%;text-indent:0px;
+
+}p.titletop {
+
+   text-align:center;
+   margin-top:2em;
+   margin-bottom:0em;
+   font-size:130%;text-indent:0px;
+
+}p.figure {
+
+   text-align:right;
+   margin-top:10em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+
+}p.copyright {
+
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}p.copyrighttop {
+
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}p.copyright1 {
+
+   margin-top:0em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}p.dedication {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0px;
+   font-size:100%;text-indent:0px;
+
+}h1.prefacehead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.noindent {
+
+   text-align:justify;
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+
+}
+p.P12 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P13 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.75em;
+   margin-top:0px;
+   margin-bottom:14px;
+   font-size:100%;
+}p.head2 {
+
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}
+p.P17 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.5em;
+   margin-top:17px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P18 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P19 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:2.5em;
+   margin-top:0px;
+   margin-bottom:14px;
+   font-size:100%;
+}h1.tochead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.tocentry1 {
+
+   text-indent:-4.5em;
+   margin-left:4.5em;
+   margin-top:1em;
+   margin-bottom:0px;
+   font-size:100%;text-align:left;
+
+}p.tocentry1 {
+
+   text-indent:-4.5em;
+   margin-left:4.5em;
+   margin-top:0em;
+   margin-bottom:0px;
+   font-size:100%;text-align:left;
+
+}h1.illustrationhead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.illustrationentry1 {
+
+   text-indent:-4.5em;
+   margin-left:4.5em;
+   margin-top:1em;
+   margin-bottom:0px;
+   font-size:100%;text-align:left;
+
+}p.illustrationentry2 {
+
+   text-indent:-4.5em;
+   margin-left:4.5em;
+   margin-top:0em;
+   margin-bottom:0px;
+   font-size:100%;text-align:left;
+
+}h1.ackhead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.indent {
+
+   text-align:justify;
+   text-indent:1.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}p.footnote {
+
+   text-align:justify;
+   text-indent:-0.25em;
+   margin-left:0.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;
+}h1.chaptertitle {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:14px;
+   font-size:130%;
+}h2.head2 {
+
+   text-align:center;
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:210%;
+}h3.head3 {
+
+   text-align:center;
+   margin-top:1.5em;
+   margin-bottom:0em;
+   font-size:120%;
+}
+p.P31 {
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+   text-align:left;
+}
+p.P30 {
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:14px;
+   font-size:100%;
+   text-align:left;
+}
+p.P32 {
+   text-align:justify;
+   text-indent:-0.25em;
+   margin-left:0.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;
+}
+p.P33 {
+   text-align:justify;
+   text-indent:-0.5em;
+   margin-left:0.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;
+}h4.head4 {
+
+   margin-top:1.5em;
+   margin-bottom:0em;
+   font-size:100%;
+}
+p.P37 {
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+   text-align:left;
+}
+p.P38 {
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+   text-align:left;
+}
+p.P39 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P40 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1.5em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}p.figure {
+
+   text-align:center;
+   margin-top:1em;
+   margin-bottom:1em;
+   font-size:100%;text-indent:0px;
+
+}p.figcaption {
+
+   margin-top:0px;
+   margin-bottom:0.5em;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}p.figcaption1 {
+
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:70%;text-indent:0px;
+   text-align:left;
+
+}p.figcaption2 {
+
+   margin-top:0px;
+   margin-bottom:1em;
+   font-size:70%;text-indent:0px;
+   text-align:left;
+
+}
+p.P45 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:14px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P46 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}p.nulist1 {
+
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:14px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P53 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P54 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1em;
+   margin-top:0px;
+   margin-bottom:11px;
+   font-size:100%;
+}
+p.P8 {
+   text-align:center;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+   text-indent:0px;
+}
+p.P58 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:0.25em;
+   margin-top:0px;
+   margin-bottom:24px;
+   font-size:100%;
+}
+p.P25 {
+   text-align:justify;
+   text-indent:1.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P63 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:3.75em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}
+p.P65 {
+   text-align:justify;
+   margin-left:0.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+   text-indent:0px;
+}
+p.P66 {
+   text-align:justify;
+   margin-left:0.5em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+   text-indent:0px;
+}
+p.P36 {
+   text-align:justify;
+   text-indent:1.25em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}
+p.P68 {
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:12px;
+   font-size:100%;
+   text-align:left;
+}p.nulist2 {
+
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P74 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:3em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P75 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:0.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P77 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:2em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P78 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:2em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}
+p.P79 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.75em;
+   margin-top:17px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P80 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:3.25em;
+   margin-top:0px;
+   margin-bottom:24px;
+   font-size:100%;
+}p.indenttop {
+
+   text-align:justify;
+   text-indent:1.25em;
+   margin-top:1em;
+   margin-bottom:0px;
+   font-size:100%;
+}p.noindent1 {
+
+   text-align:justify;
+   margin-top:0em;
+   margin-bottom:0em;
+   font-size:100%;text-indent:0px;
+
+}
+p.P87 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1em;
+   margin-top:12px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P88 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:0.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P90 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1.25em;
+   margin-top:0px;
+   margin-bottom:15px;
+   font-size:100%;
+}
+p.P97 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:3.25em;
+   margin-top:17px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P98 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:3.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P104 {
+   text-align:justify;
+   margin-left:1.5em;
+   margin-right:0.25em;
+   margin-top:0px;
+   margin-bottom:24px;
+   font-size:100%;
+   text-indent:0px;
+}
+p.P105 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:2.5em;
+   margin-top:20px;
+   margin-bottom:14px;
+   font-size:100%;
+}
+p.P106 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P107 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:1.75em;
+   margin-top:0px;
+   margin-bottom:18px;
+   font-size:100%;
+}
+p.P109 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}p.orn {
+
+   text-align:center;
+   margin-top:1em;
+   margin-bottom:1em;
+   font-size:100%;text-indent:0px;
+
+}h5.head4 {
+
+   margin-top:1.5em;
+   margin-bottom:0em;
+   font-size:100%;
+}p.ullist2 {
+
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P120 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:2em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P103 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1.75em;
+   margin-top:0px;
+   margin-bottom:3px;
+   font-size:100%;
+}
+p.P125 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:3em;
+   margin-top:10px;
+   margin-bottom:0px;
+   font-size:100%;
+}p.center {
+
+   text-align:center;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;text-indent:0px;
+
+}
+p.P130 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:3em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P131 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:3em;
+   margin-top:0px;
+   margin-bottom:12px;
+   font-size:100%;
+}
+p.P134 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:0.5em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P135 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.75em;
+   margin-top:13px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P136 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.75em;
+   margin-right:0.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P137 {
+   text-indent:-1em;
+   margin-left:2.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+   text-align:left;
+}
+p.P138 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}h5.noindent {
+
+   text-align:justify;
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:100%;
+}
+p.P142 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:1.75em;
+   margin-top:17px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P143 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1.5em;
+   margin-right:2.75em;
+   margin-top:0px;
+   margin-bottom:19px;
+   font-size:100%;
+}
+p.P144 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:0.25em;
+   margin-top:17px;
+   margin-bottom:0px;
+   font-size:100%;
+}
+p.P145 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:0.5em;
+   margin-top:0px;
+   margin-bottom:17px;
+   font-size:100%;
+}
+p.P147 {
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:2.25em;
+   margin-right:3.75em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;
+}h1.refhead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.referencetop {
+
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1em;
+   margin-top:1em;
+   margin-bottom:0px;
+   font-size:90%;
+}p.reference {
+
+   text-align:justify;
+   text-indent:-1em;
+   margin-left:1em;
+   margin-top:0em;
+   margin-bottom:0px;
+   font-size:90%;
+}h1.authorhead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.float {
+
+   float:left;
+   margin-right:1em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:100%;text-indent:0px;
+   text-align:left;
+
+}h1.indexhead {
+
+   text-align:center;
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:180%;
+}p.indexentry1 {
+
+   text-indent:-2.25em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;text-align:left;
+
+}p.indexentry2 {
+
+   text-indent:-2.25em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:1em;
+   font-size:90%;text-align:left;
+
+}p.indexentry3 {
+
+   text-indent:-1.5em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;text-align:left;
+
+}p.indexentry4 {
+
+   text-indent:-0.75em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;text-align:left;
+
+}p.indexentry5 {
+
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;text-indent:0px;
+   text-align:left;
+
+}p.bmhead {
+
+   margin-top:3em;
+   margin-bottom:0em;
+   font-size:100%;text-align:center;
+   text-indent:0px;
+
+}p.bmcenter {
+
+   margin-top:0px;
+   margin-bottom:0em;
+   font-size:100%;
+   text-align:center;text-indent:0px;
+
+}
+p.P164 {
+   text-indent:-1em;
+   margin-left:1em;
+   margin-top:0px;
+   margin-bottom:3px;
+   font-size:90%;
+   text-align:left;
+}p.bmhead2 {
+
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:100%;text-align:center;
+   text-indent:0px;
+
+}p.bmhead3 {
+
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:110%;
+   text-align:center;text-indent:0px;
+
+}p.bmtext {
+
+   text-align:justify;
+   margin-top:1em;
+   margin-bottom:0em;
+   font-size:90%;text-indent:0px;
+
+}
+p.P154 {
+   text-indent:-2.25em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:0px;
+   font-size:90%;
+   text-align:left;
+}
+p.P155 {
+   text-indent:-2.25em;
+   margin-left:2.25em;
+   margin-top:0px;
+   margin-bottom:11px;
+   font-size:90%;
+   text-align:left;
+}p.bmtext1 {
+
+   text-align:justify;
+   margin-top:0em;
+   margin-bottom:0em;
+   font-size:90%;text-indent:0px;
+
+}table.table1 {
+
+   margin-bottom:1em;
+   margin-top:1em;
+}
+tr.T187_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.25em;
+}
+tr.T187_Row {
+   vertical-align:top;
+   padding-top:0.25em;
+   padding-bottom:0.25em;
+}
+tr.T187_LastRow {
+   vertical-align:top;
+   padding-top:0.25em;
+   padding-bottom:0em;
+}
+tr.T188_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.125em;
+}
+tr.T188_Row {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0.125em;
+}
+tr.T188_LastRow {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0em;
+}
+tr.T189_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.125em;
+}
+tr.T189_Row {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0.125em;
+}
+tr.T189_LastRow {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0em;
+}
+tr.T190_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.25em;
+}
+tr.T190_LastRow {
+   vertical-align:top;
+   padding-top:0.25em;
+   padding-bottom:0em;
+}
+tr.T191_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.25em;
+}
+tr.T191_LastRow {
+   vertical-align:top;
+   padding-top:0.25em;
+   padding-bottom:0em;
+}
+tr.T192_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.125em;
+}
+tr.T192_Row {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0.125em;
+}
+tr.T192_LastRow {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0em;
+}
+tr.T416_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T416_Row {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T417_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T417_Row {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T417_LastRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T195_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T195_Row {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T195_LastRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T196_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0.125em;
+}
+tr.T196_Row {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0.125em;
+}
+tr.T196_LastRow {
+   vertical-align:top;
+   padding-top:0.125em;
+   padding-bottom:0em;
+}
+tr.T197_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T197_Row {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T197_LastRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T198_FirstRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T198_Row {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T198_LastRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+tr.T416_LastRow {
+   vertical-align:top;
+   padding-top:0em;
+   padding-bottom:0em;
+}
+td.C410 {
+   background-color:#e6e7e8;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+   border-top:solid 1px;
+   padding:0.5em;
+}
+td.C412 {
+   background-color:#e6e7e8;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+   border-top:solid 1px;
+   padding:0.5em;
+   border-right:solid 1px;
+}
+td.C411 {
+   padding:0.5em;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+}
+td.C413 {
+   padding:0.5em;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+   border-right:solid 1px;
+}
+td.C414 {
+   padding:0.5em;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+   text-align:center;
+}
+td.C415 {
+   padding:0.5em;
+   border-bottom:solid 1px;
+   border-left:solid 1px;
+   text-align:center;
+   border-right:solid 1px;
+}
+td.T197_Column1 {
+   padding-right:1.375em;
+}
+td.T197_Column2 {
+   padding-left:1.375em;
+}
+td.T198_Column1 {
+   padding-right:1.75em;
+}
+td.T198_Column2 {
+   padding-left:1.75em;
+}ol.ollist {
+
+   list-style-type:decimal;
+   margin-top:1em;
+   margin-bottom:1em;
+}ul.unlist {
+
+   list-style-type:disc;
+   margin-top:1em;
+   text-align:justify;
+   margin-bottom:1em;
+}ul.unlist1 {
+
+   list-style-type:disc;
+   margin-top:1em;
+   text-align:justify;
+   margin-bottom:1em;font-size:90%;
+
+}
+li.C199{
+   margin-bottom:0px;
+}
+li.C261{
+   margin-bottom:14px;
+}div.blockquote {
+
+}
+img.Image169 {
+   width:50%;
+}
+img.Image170 {
+   width:60%;
+}
+img.Image173 {
+   width:70%;
+}
+img.Image174 {
+   width:100%;
+}
+img.Image175 {
+   width:80%;
+}
+img.Image184 {
+   width:0%;
+}
+img.Image186 {
+   width:30%;
+}

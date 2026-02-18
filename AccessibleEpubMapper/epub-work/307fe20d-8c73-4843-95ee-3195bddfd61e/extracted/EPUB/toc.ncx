@@ -1,0 +1,614 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ncx version="2005-1" xml:lang="en-US" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta name="dtb:uid" content="p9781637429419" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="166" />
+    <meta name="dtb:maxPageNumber" content="166" />
+  </head>
+  <docTitle>
+    <text>Rethinking Information</text>
+  </docTitle>
+  <docAuthor>
+    <text>Jeremy L. Boerger</text>
+  </docAuthor>
+  <navMap>
+    <navPoint id="nav0" playOrder="0">
+<navLabel><text>Cover</text></navLabel>
+<content src="xhtml/00_Cover.xhtml" />
+</navPoint><navPoint id="nav1" playOrder="1">
+      <navLabel>
+        <text>Halftitle Page</text>
+      </navLabel>
+      <content src="xhtml/00_Halftitle_Page.xhtml" />
+    </navPoint>
+    <navPoint id="nav2" playOrder="2">
+      <navLabel>
+        <text>Title Page</text>
+      </navLabel>
+      <content src="xhtml/01_Title_Page.xhtml" />
+    </navPoint>
+    <navPoint id="nav3" playOrder="3">
+      <navLabel>
+        <text>Copyright Page</text>
+      </navLabel>
+      <content src="xhtml/02_Copyright_Page.xhtml" />
+    </navPoint>
+    <navPoint id="nav4" playOrder="4">
+      <navLabel>
+        <text>Dedication</text>
+      </navLabel>
+      <content src="xhtml/03_Dedication.xhtml" />
+    </navPoint>
+    <navPoint id="nav5" playOrder="5">
+      <navLabel>
+        <text>Description</text>
+      </navLabel>
+      <content src="xhtml/04_Description.xhtml" />
+    </navPoint>
+    <navPoint id="nav6" playOrder="6">
+      <navLabel>
+        <text>Contents</text>
+      </navLabel>
+      <content src="xhtml/05_Contents.xhtml" />
+    </navPoint>
+    <navPoint id="nav7" playOrder="7">
+      <navLabel>
+        <text>List of Figures</text>
+      </navLabel>
+      <content src="xhtml/06_List_of_Figures.xhtml" />
+    </navPoint>
+    <navPoint id="nav8" playOrder="8">
+      <navLabel>
+        <text>Acknowledgments</text>
+      </navLabel>
+      <content src="xhtml/07_Acknowledgments.xhtml" />
+    </navPoint>
+    <navPoint id="nav9" playOrder="9">
+      <navLabel>
+        <text>Chapter 1 Introduction</text>
+      </navLabel>
+      <content src="xhtml/08_Chapter_1_Introduction.xhtml" />
+    </navPoint>
+    <navPoint id="nav10" playOrder="10">
+      <navLabel>
+        <text>Chapter 2 The Philosophy of ITAM</text>
+      </navLabel>
+      <content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml" />
+    </navPoint>
+    <navPoint id="nav11" playOrder="11">
+      <navLabel>
+        <text>Chapter 3 Starting The Pragmatic ITAM Method: Phase One</text>
+      </navLabel>
+      <content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml" />
+    </navPoint>
+    <navPoint id="nav12" playOrder="12">
+      <navLabel>
+        <text>Chapter 4 Starting The Pragmatic ITAM Method: Phase Two</text>
+      </navLabel>
+      <content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml" />
+    </navPoint>
+    <navPoint id="nav13" playOrder="13">
+      <navLabel>
+        <text>Chapter 5 Starting The Pragmatic ITAM Method: Phase Three</text>
+      </navLabel>
+      <content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml" />
+    </navPoint>
+    <navPoint id="nav14" playOrder="14">
+      <navLabel>
+        <text>Chapter 6 Weaponizing Your ITAM During Mergers, Acquisitions, and Software License Audits</text>
+      </navLabel>
+      <content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml" />
+    </navPoint>
+    <navPoint id="nav15" playOrder="15">
+      <navLabel>
+        <text>Chapter 7 Building the Infrastructure for a Successful ITAM Program</text>
+      </navLabel>
+      <content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml" />
+    </navPoint>
+    <navPoint id="nav16" playOrder="16">
+      <navLabel>
+        <text>Chapter 8 The Future of ITAM</text>
+      </navLabel>
+      <content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml" />
+    </navPoint>
+    <navPoint id="nav17" playOrder="17">
+      <navLabel>
+        <text>Chapter 9 Conclusion</text>
+      </navLabel>
+      <content src="xhtml/16_Chapter_9_Conclusion.xhtml" />
+    </navPoint>
+    <navPoint id="nav18" playOrder="18">
+      <navLabel>
+        <text>Appendix A Common ITAM “Critical Fields”</text>
+      </navLabel>
+      <content src="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml" />
+    </navPoint>
+    <navPoint id="nav19" playOrder="19">
+      <navLabel>
+        <text>Appendix B Common ITAM Acronyms</text>
+      </navLabel>
+      <content src="xhtml/18_Appendix_B_Common_ITAM_Acronyms.xhtml" />
+    </navPoint>
+    <navPoint id="nav20" playOrder="20">
+      <navLabel>
+        <text>References</text>
+      </navLabel>
+      <content src="xhtml/19_References.xhtml" />
+    </navPoint>
+    <navPoint id="nav21" playOrder="21">
+      <navLabel>
+        <text>About the Author</text>
+      </navLabel>
+      <content src="xhtml/20_About_the_Author.xhtml" />
+    </navPoint>
+    <navPoint id="nav22" playOrder="22">
+      <navLabel>
+        <text>Index</text>
+      </navLabel>
+      <content src="xhtml/21_Index.xhtml" />
+    </navPoint>
+    <navPoint id="nav23" playOrder="23">
+      <navLabel>
+        <text>Backmatter</text>
+      </navLabel>
+      <content src="xhtml/22_Backmatter.xhtml" />
+    </navPoint>
+  </navMap>
+<pageList><pageTarget type="normal" playOrder="24" value="i" id="page_i">
+<navLabel><text>i</text></navLabel>
+<content src="xhtml/00_Halftitle_Page.xhtml#page_i" />
+</pageTarget><pageTarget type="normal" playOrder="25" value="iii" id="page_iii">
+<navLabel><text>iii</text></navLabel>
+<content src="xhtml/01_Title_Page.xhtml#page_iii" />
+</pageTarget><pageTarget type="normal" playOrder="26" value="iv" id="page_iv">
+<navLabel><text>iv</text></navLabel>
+<content src="xhtml/02_Copyright_Page.xhtml#page_iv" />
+</pageTarget><pageTarget type="normal" playOrder="27" value="v" id="page_v">
+<navLabel><text>v</text></navLabel>
+<content src="xhtml/03_Dedication.xhtml#page_v" />
+</pageTarget><pageTarget type="normal" playOrder="28" value="vii" id="page_vii">
+<navLabel><text>vii</text></navLabel>
+<content src="xhtml/04_Description.xhtml#page_vii" />
+</pageTarget><pageTarget type="normal" playOrder="29" value="ix" id="page_ix">
+<navLabel><text>ix</text></navLabel>
+<content src="xhtml/05_Contents.xhtml#page_ix" />
+</pageTarget><pageTarget type="normal" playOrder="30" value="xi" id="page_xi">
+<navLabel><text>xi</text></navLabel>
+<content src="xhtml/06_List_of_Figures.xhtml#page_xi" />
+</pageTarget><pageTarget type="normal" playOrder="31" value="xiii" id="page_xiii">
+<navLabel><text>xiii</text></navLabel>
+<content src="xhtml/07_Acknowledgments.xhtml#page_xiii" />
+</pageTarget><pageTarget type="normal" playOrder="32" value="xiv" id="page_xiv">
+<navLabel><text>xiv</text></navLabel>
+<content src="xhtml/07_Acknowledgments.xhtml#page_xiv" />
+</pageTarget><pageTarget type="normal" playOrder="33" value="1" id="page_1">
+<navLabel><text>1</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_1" />
+</pageTarget><pageTarget type="normal" playOrder="34" value="2" id="page_2">
+<navLabel><text>2</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_2" />
+</pageTarget><pageTarget type="normal" playOrder="35" value="3" id="page_3">
+<navLabel><text>3</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_3" />
+</pageTarget><pageTarget type="normal" playOrder="36" value="4" id="page_4">
+<navLabel><text>4</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_4" />
+</pageTarget><pageTarget type="normal" playOrder="37" value="5" id="page_5">
+<navLabel><text>5</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_5" />
+</pageTarget><pageTarget type="normal" playOrder="38" value="6" id="page_6">
+<navLabel><text>6</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_6" />
+</pageTarget><pageTarget type="normal" playOrder="39" value="7" id="page_7">
+<navLabel><text>7</text></navLabel>
+<content src="xhtml/08_Chapter_1_Introduction.xhtml#page_7" />
+</pageTarget><pageTarget type="normal" playOrder="40" value="9" id="page_9">
+<navLabel><text>9</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_9" />
+</pageTarget><pageTarget type="normal" playOrder="41" value="10" id="page_10">
+<navLabel><text>10</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_10" />
+</pageTarget><pageTarget type="normal" playOrder="42" value="11" id="page_11">
+<navLabel><text>11</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_11" />
+</pageTarget><pageTarget type="normal" playOrder="43" value="12" id="page_12">
+<navLabel><text>12</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_12" />
+</pageTarget><pageTarget type="normal" playOrder="44" value="13" id="page_13">
+<navLabel><text>13</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_13" />
+</pageTarget><pageTarget type="normal" playOrder="45" value="14" id="page_14">
+<navLabel><text>14</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_14" />
+</pageTarget><pageTarget type="normal" playOrder="46" value="15" id="page_15">
+<navLabel><text>15</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_15" />
+</pageTarget><pageTarget type="normal" playOrder="47" value="16" id="page_16">
+<navLabel><text>16</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_16" />
+</pageTarget><pageTarget type="normal" playOrder="48" value="17" id="page_17">
+<navLabel><text>17</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_17" />
+</pageTarget><pageTarget type="normal" playOrder="49" value="18" id="page_18">
+<navLabel><text>18</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_18" />
+</pageTarget><pageTarget type="normal" playOrder="50" value="19" id="page_19">
+<navLabel><text>19</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_19" />
+</pageTarget><pageTarget type="normal" playOrder="51" value="20" id="page_20">
+<navLabel><text>20</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_20" />
+</pageTarget><pageTarget type="normal" playOrder="52" value="21" id="page_21">
+<navLabel><text>21</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_21" />
+</pageTarget><pageTarget type="normal" playOrder="53" value="22" id="page_22">
+<navLabel><text>22</text></navLabel>
+<content src="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml#page_22" />
+</pageTarget><pageTarget type="normal" playOrder="54" value="23" id="page_23">
+<navLabel><text>23</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_23" />
+</pageTarget><pageTarget type="normal" playOrder="55" value="24" id="page_24">
+<navLabel><text>24</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_24" />
+</pageTarget><pageTarget type="normal" playOrder="56" value="25" id="page_25">
+<navLabel><text>25</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_25" />
+</pageTarget><pageTarget type="normal" playOrder="57" value="26" id="page_26">
+<navLabel><text>26</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_26" />
+</pageTarget><pageTarget type="normal" playOrder="58" value="27" id="page_27">
+<navLabel><text>27</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_27" />
+</pageTarget><pageTarget type="normal" playOrder="59" value="28" id="page_28">
+<navLabel><text>28</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_28" />
+</pageTarget><pageTarget type="normal" playOrder="60" value="29" id="page_29">
+<navLabel><text>29</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_29" />
+</pageTarget><pageTarget type="normal" playOrder="61" value="30" id="page_30">
+<navLabel><text>30</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_30" />
+</pageTarget><pageTarget type="normal" playOrder="62" value="31" id="page_31">
+<navLabel><text>31</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_31" />
+</pageTarget><pageTarget type="normal" playOrder="63" value="32" id="page_32">
+<navLabel><text>32</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_32" />
+</pageTarget><pageTarget type="normal" playOrder="64" value="33" id="page_33">
+<navLabel><text>33</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_33" />
+</pageTarget><pageTarget type="normal" playOrder="65" value="34" id="page_34">
+<navLabel><text>34</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_34" />
+</pageTarget><pageTarget type="normal" playOrder="66" value="35" id="page_35">
+<navLabel><text>35</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_35" />
+</pageTarget><pageTarget type="normal" playOrder="67" value="36" id="page_36">
+<navLabel><text>36</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_36" />
+</pageTarget><pageTarget type="normal" playOrder="68" value="37" id="page_37">
+<navLabel><text>37</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_37" />
+</pageTarget><pageTarget type="normal" playOrder="69" value="38" id="page_38">
+<navLabel><text>38</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_38" />
+</pageTarget><pageTarget type="normal" playOrder="70" value="39" id="page_39">
+<navLabel><text>39</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_39" />
+</pageTarget><pageTarget type="normal" playOrder="71" value="40" id="page_40">
+<navLabel><text>40</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_40" />
+</pageTarget><pageTarget type="normal" playOrder="72" value="41" id="page_41">
+<navLabel><text>41</text></navLabel>
+<content src="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml#page_41" />
+</pageTarget><pageTarget type="normal" playOrder="73" value="43" id="page_43">
+<navLabel><text>43</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_43" />
+</pageTarget><pageTarget type="normal" playOrder="74" value="44" id="page_44">
+<navLabel><text>44</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_44" />
+</pageTarget><pageTarget type="normal" playOrder="75" value="45" id="page_45">
+<navLabel><text>45</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_45" />
+</pageTarget><pageTarget type="normal" playOrder="76" value="46" id="page_46">
+<navLabel><text>46</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_46" />
+</pageTarget><pageTarget type="normal" playOrder="77" value="47" id="page_47">
+<navLabel><text>47</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_47" />
+</pageTarget><pageTarget type="normal" playOrder="78" value="48" id="page_48">
+<navLabel><text>48</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_48" />
+</pageTarget><pageTarget type="normal" playOrder="79" value="49" id="page_49">
+<navLabel><text>49</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_49" />
+</pageTarget><pageTarget type="normal" playOrder="80" value="50" id="page_50">
+<navLabel><text>50</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_50" />
+</pageTarget><pageTarget type="normal" playOrder="81" value="51" id="page_51">
+<navLabel><text>51</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_51" />
+</pageTarget><pageTarget type="normal" playOrder="82" value="52" id="page_52">
+<navLabel><text>52</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_52" />
+</pageTarget><pageTarget type="normal" playOrder="83" value="53" id="page_53">
+<navLabel><text>53</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_53" />
+</pageTarget><pageTarget type="normal" playOrder="84" value="54" id="page_54">
+<navLabel><text>54</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_54" />
+</pageTarget><pageTarget type="normal" playOrder="85" value="55" id="page_55">
+<navLabel><text>55</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_55" />
+</pageTarget><pageTarget type="normal" playOrder="86" value="56" id="page_56">
+<navLabel><text>56</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_56" />
+</pageTarget><pageTarget type="normal" playOrder="87" value="57" id="page_57">
+<navLabel><text>57</text></navLabel>
+<content src="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml#page_57" />
+</pageTarget><pageTarget type="normal" playOrder="88" value="59" id="page_59">
+<navLabel><text>59</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_59" />
+</pageTarget><pageTarget type="normal" playOrder="89" value="60" id="page_60">
+<navLabel><text>60</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_60" />
+</pageTarget><pageTarget type="normal" playOrder="90" value="61" id="page_61">
+<navLabel><text>61</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_61" />
+</pageTarget><pageTarget type="normal" playOrder="91" value="62" id="page_62">
+<navLabel><text>62</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_62" />
+</pageTarget><pageTarget type="normal" playOrder="92" value="63" id="page_63">
+<navLabel><text>63</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_63" />
+</pageTarget><pageTarget type="normal" playOrder="93" value="64" id="page_64">
+<navLabel><text>64</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_64" />
+</pageTarget><pageTarget type="normal" playOrder="94" value="65" id="page_65">
+<navLabel><text>65</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_65" />
+</pageTarget><pageTarget type="normal" playOrder="95" value="66" id="page_66">
+<navLabel><text>66</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_66" />
+</pageTarget><pageTarget type="normal" playOrder="96" value="67" id="page_67">
+<navLabel><text>67</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_67" />
+</pageTarget><pageTarget type="normal" playOrder="97" value="68" id="page_68">
+<navLabel><text>68</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_68" />
+</pageTarget><pageTarget type="normal" playOrder="98" value="69" id="page_69">
+<navLabel><text>69</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_69" />
+</pageTarget><pageTarget type="normal" playOrder="99" value="70" id="page_70">
+<navLabel><text>70</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_70" />
+</pageTarget><pageTarget type="normal" playOrder="100" value="71" id="page_71">
+<navLabel><text>71</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_71" />
+</pageTarget><pageTarget type="normal" playOrder="101" value="72" id="page_72">
+<navLabel><text>72</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_72" />
+</pageTarget><pageTarget type="normal" playOrder="102" value="73" id="page_73">
+<navLabel><text>73</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_73" />
+</pageTarget><pageTarget type="normal" playOrder="103" value="74" id="page_74">
+<navLabel><text>74</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_74" />
+</pageTarget><pageTarget type="normal" playOrder="104" value="75" id="page_75">
+<navLabel><text>75</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_75" />
+</pageTarget><pageTarget type="normal" playOrder="105" value="76" id="page_76">
+<navLabel><text>76</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_76" />
+</pageTarget><pageTarget type="normal" playOrder="106" value="77" id="page_77">
+<navLabel><text>77</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_77" />
+</pageTarget><pageTarget type="normal" playOrder="107" value="78" id="page_78">
+<navLabel><text>78</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_78" />
+</pageTarget><pageTarget type="normal" playOrder="108" value="79" id="page_79">
+<navLabel><text>79</text></navLabel>
+<content src="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml#page_79" />
+</pageTarget><pageTarget type="normal" playOrder="109" value="81" id="page_81">
+<navLabel><text>81</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_81" />
+</pageTarget><pageTarget type="normal" playOrder="110" value="82" id="page_82">
+<navLabel><text>82</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_82" />
+</pageTarget><pageTarget type="normal" playOrder="111" value="83" id="page_83">
+<navLabel><text>83</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_83" />
+</pageTarget><pageTarget type="normal" playOrder="112" value="84" id="page_84">
+<navLabel><text>84</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_84" />
+</pageTarget><pageTarget type="normal" playOrder="113" value="85" id="page_85">
+<navLabel><text>85</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_85" />
+</pageTarget><pageTarget type="normal" playOrder="114" value="86" id="page_86">
+<navLabel><text>86</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_86" />
+</pageTarget><pageTarget type="normal" playOrder="115" value="87" id="page_87">
+<navLabel><text>87</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_87" />
+</pageTarget><pageTarget type="normal" playOrder="116" value="88" id="page_88">
+<navLabel><text>88</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_88" />
+</pageTarget><pageTarget type="normal" playOrder="117" value="89" id="page_89">
+<navLabel><text>89</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_89" />
+</pageTarget><pageTarget type="normal" playOrder="118" value="90" id="page_90">
+<navLabel><text>90</text></navLabel>
+<content src="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml#page_90" />
+</pageTarget><pageTarget type="normal" playOrder="119" value="91" id="page_91">
+<navLabel><text>91</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_91" />
+</pageTarget><pageTarget type="normal" playOrder="120" value="92" id="page_92">
+<navLabel><text>92</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_92" />
+</pageTarget><pageTarget type="normal" playOrder="121" value="93" id="page_93">
+<navLabel><text>93</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_93" />
+</pageTarget><pageTarget type="normal" playOrder="122" value="94" id="page_94">
+<navLabel><text>94</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_94" />
+</pageTarget><pageTarget type="normal" playOrder="123" value="95" id="page_95">
+<navLabel><text>95</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_95" />
+</pageTarget><pageTarget type="normal" playOrder="124" value="96" id="page_96">
+<navLabel><text>96</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_96" />
+</pageTarget><pageTarget type="normal" playOrder="125" value="97" id="page_97">
+<navLabel><text>97</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_97" />
+</pageTarget><pageTarget type="normal" playOrder="126" value="98" id="page_98">
+<navLabel><text>98</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_98" />
+</pageTarget><pageTarget type="normal" playOrder="127" value="99" id="page_99">
+<navLabel><text>99</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_99" />
+</pageTarget><pageTarget type="normal" playOrder="128" value="100" id="page_100">
+<navLabel><text>100</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_100" />
+</pageTarget><pageTarget type="normal" playOrder="129" value="101" id="page_101">
+<navLabel><text>101</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_101" />
+</pageTarget><pageTarget type="normal" playOrder="130" value="102" id="page_102">
+<navLabel><text>102</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_102" />
+</pageTarget><pageTarget type="normal" playOrder="131" value="103" id="page_103">
+<navLabel><text>103</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_103" />
+</pageTarget><pageTarget type="normal" playOrder="132" value="104" id="page_104">
+<navLabel><text>104</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_104" />
+</pageTarget><pageTarget type="normal" playOrder="133" value="105" id="page_105">
+<navLabel><text>105</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_105" />
+</pageTarget><pageTarget type="normal" playOrder="134" value="106" id="page_106">
+<navLabel><text>106</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_106" />
+</pageTarget><pageTarget type="normal" playOrder="135" value="107" id="page_107">
+<navLabel><text>107</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_107" />
+</pageTarget><pageTarget type="normal" playOrder="136" value="108" id="page_108">
+<navLabel><text>108</text></navLabel>
+<content src="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml#page_108" />
+</pageTarget><pageTarget type="normal" playOrder="137" value="109" id="page_109">
+<navLabel><text>109</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_109" />
+</pageTarget><pageTarget type="normal" playOrder="138" value="110" id="page_110">
+<navLabel><text>110</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_110" />
+</pageTarget><pageTarget type="normal" playOrder="139" value="111" id="page_111">
+<navLabel><text>111</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_111" />
+</pageTarget><pageTarget type="normal" playOrder="140" value="112" id="page_112">
+<navLabel><text>112</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_112" />
+</pageTarget><pageTarget type="normal" playOrder="141" value="113" id="page_113">
+<navLabel><text>113</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_113" />
+</pageTarget><pageTarget type="normal" playOrder="142" value="114" id="page_114">
+<navLabel><text>114</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_114" />
+</pageTarget><pageTarget type="normal" playOrder="143" value="115" id="page_115">
+<navLabel><text>115</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_115" />
+</pageTarget><pageTarget type="normal" playOrder="144" value="116" id="page_116">
+<navLabel><text>116</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_116" />
+</pageTarget><pageTarget type="normal" playOrder="145" value="117" id="page_117">
+<navLabel><text>117</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_117" />
+</pageTarget><pageTarget type="normal" playOrder="146" value="118" id="page_118">
+<navLabel><text>118</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_118" />
+</pageTarget><pageTarget type="normal" playOrder="147" value="119" id="page_119">
+<navLabel><text>119</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_119" />
+</pageTarget><pageTarget type="normal" playOrder="148" value="120" id="page_120">
+<navLabel><text>120</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_120" />
+</pageTarget><pageTarget type="normal" playOrder="149" value="121" id="page_121">
+<navLabel><text>121</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_121" />
+</pageTarget><pageTarget type="normal" playOrder="150" value="122" id="page_122">
+<navLabel><text>122</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_122" />
+</pageTarget><pageTarget type="normal" playOrder="151" value="123" id="page_123">
+<navLabel><text>123</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_123" />
+</pageTarget><pageTarget type="normal" playOrder="152" value="124" id="page_124">
+<navLabel><text>124</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_124" />
+</pageTarget><pageTarget type="normal" playOrder="153" value="125" id="page_125">
+<navLabel><text>125</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_125" />
+</pageTarget><pageTarget type="normal" playOrder="154" value="126" id="page_126">
+<navLabel><text>126</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_126" />
+</pageTarget><pageTarget type="normal" playOrder="155" value="127" id="page_127">
+<navLabel><text>127</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_127" />
+</pageTarget><pageTarget type="normal" playOrder="156" value="128" id="page_128">
+<navLabel><text>128</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_128" />
+</pageTarget><pageTarget type="normal" playOrder="157" value="129" id="page_129">
+<navLabel><text>129</text></navLabel>
+<content src="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml#page_129" />
+</pageTarget><pageTarget type="normal" playOrder="158" value="131" id="page_131">
+<navLabel><text>131</text></navLabel>
+<content src="xhtml/16_Chapter_9_Conclusion.xhtml#page_131" />
+</pageTarget><pageTarget type="normal" playOrder="159" value="132" id="page_132">
+<navLabel><text>132</text></navLabel>
+<content src="xhtml/16_Chapter_9_Conclusion.xhtml#page_132" />
+</pageTarget><pageTarget type="normal" playOrder="160" value="133" id="page_133">
+<navLabel><text>133</text></navLabel>
+<content src="xhtml/16_Chapter_9_Conclusion.xhtml#page_133" />
+</pageTarget><pageTarget type="normal" playOrder="161" value="134" id="page_134">
+<navLabel><text>134</text></navLabel>
+<content src="xhtml/16_Chapter_9_Conclusion.xhtml#page_134" />
+</pageTarget><pageTarget type="normal" playOrder="162" value="135" id="page_135">
+<navLabel><text>135</text></navLabel>
+<content src="xhtml/16_Chapter_9_Conclusion.xhtml#page_135" />
+</pageTarget><pageTarget type="normal" playOrder="163" value="137" id="page_137">
+<navLabel><text>137</text></navLabel>
+<content src="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml#page_137" />
+</pageTarget><pageTarget type="normal" playOrder="164" value="138" id="page_138">
+<navLabel><text>138</text></navLabel>
+<content src="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml#page_138" />
+</pageTarget><pageTarget type="normal" playOrder="165" value="139" id="page_139">
+<navLabel><text>139</text></navLabel>
+<content src="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml#page_139" />
+</pageTarget><pageTarget type="normal" playOrder="166" value="140" id="page_140">
+<navLabel><text>140</text></navLabel>
+<content src="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml#page_140" />
+</pageTarget><pageTarget type="normal" playOrder="167" value="141" id="page_141">
+<navLabel><text>141</text></navLabel>
+<content src="xhtml/18_Appendix_B_Common_ITAM_Acronyms.xhtml#page_141" />
+</pageTarget><pageTarget type="normal" playOrder="168" value="142" id="page_142">
+<navLabel><text>142</text></navLabel>
+<content src="xhtml/18_Appendix_B_Common_ITAM_Acronyms.xhtml#page_142" />
+</pageTarget><pageTarget type="normal" playOrder="169" value="143" id="page_143">
+<navLabel><text>143</text></navLabel>
+<content src="xhtml/19_References.xhtml#page_143" />
+</pageTarget><pageTarget type="normal" playOrder="170" value="144" id="page_144">
+<navLabel><text>144</text></navLabel>
+<content src="xhtml/19_References.xhtml#page_144" />
+</pageTarget><pageTarget type="normal" playOrder="171" value="145" id="page_145">
+<navLabel><text>145</text></navLabel>
+<content src="xhtml/19_References.xhtml#page_145" />
+</pageTarget><pageTarget type="normal" playOrder="172" value="147" id="page_147">
+<navLabel><text>147</text></navLabel>
+<content src="xhtml/20_About_the_Author.xhtml#page_147" />
+</pageTarget><pageTarget type="normal" playOrder="173" value="149" id="page_149">
+<navLabel><text>149</text></navLabel>
+<content src="xhtml/21_Index.xhtml#page_149" />
+</pageTarget><pageTarget type="normal" playOrder="174" value="150" id="page_150">
+<navLabel><text>150</text></navLabel>
+<content src="xhtml/21_Index.xhtml#page_150" />
+</pageTarget><pageTarget type="normal" playOrder="175" value="151" id="page_151">
+<navLabel><text>151</text></navLabel>
+<content src="xhtml/22_Backmatter.xhtml#page_151" />
+</pageTarget></pageList></ncx>

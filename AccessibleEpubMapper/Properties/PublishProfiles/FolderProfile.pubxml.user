@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\myprojects\AccessibleEpubMapper\AccessibleEpubMapper\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2026-01-22T05:47:30.4992144Z||;True|2026-01-21T17:37:31.9115508+05:30||;True|2026-01-21T12:02:53.8168222+05:30||;True|2026-01-19T10:05:05.8902724+05:30||;True|2026-01-19T09:39:10.2899166+05:30||;True|2026-01-19T09:30:25.1139812+05:30||;True|2026-01-19T09:25:49.4051900+05:30||;True|2026-01-19T09:06:05.8548091+05:30||;True|2026-01-16T14:59:58.2734180+05:30||;True|2026-01-16T14:38:32.4314146+05:30||;True|2026-01-16T14:29:57.2576307+05:30||;True|2026-01-09T18:23:43.0467958+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

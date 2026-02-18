@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xml:lang="en-us" lang="en-us" xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+<title>Chapter 4 Starting The Pragmatic ITAM Method: Phase Two</title>
+<link rel="stylesheet" type="text/css" href="../css/epub.css" />
+
+</head>
+<body><section epub:type="chapter" role="doc-chapter" aria-labelledby="c01">
+<h1 class="chaptertitle"><strong><a href="05_Contents.xhtml#id_194"><span id="page_43" role="doc-pagebreak" aria-label="page 43" />CHAPTER 4</a></strong></h1>
+<section>
+<h2 class="head2"><strong>Starting The Pragmatic ITAM Method: Phase Two</strong></h2>
+<section>
+<h3 class="head3"><strong>The ITAM Matrix Report</strong></h3>
+<p class="noindent">In the first phase of <em>The Pragmatic ITAM Method</em>, we can prove we satisfied the ISO/IEC 19970 requirements for their Tier 1 maturity model. This was done by the Discovery Tool Alignment report, with a heady dose of René Descartes’s philosophical teachings as an anchor.</p>
+<p class="indent">From this phase, we move up to Tier 2: Lifecycle Integration. The idea that information technology assets progress through the same standardized and measurable categories over and over again helps IT departments better align their activities with the rest of their business departments. The trouble is, most CMDBs and Asset MDRs (and even some ITAM managers) treat lifecycle flags as “nice to have.” What should be an objective description of where the asset is in its useful life becomes subjective and loses its usefulness.</p>
+<p class="indent"><em>The Pragmatic ITAM Method</em> seeks to undo this lackadaisical treatment of the Asset Lifecycle and restore its subjective usefulness by way of the ITAM Matrix Report. But before we can talk about the report, we need to discuss what the Asset Lifecycle is.</p>
+<p class="indent">By the end of this section, you will learn:</p>
+<ul class="unlist"><li class="C199"> What the Asset Lifecycle is and why it’s so important to a functional ITAM program</li>
+<li class="C199"> How <em>The Pragmatic ITAM Method</em> defines an “asset”</li>
+<li class="C199"> How you can use the Asset Lifecycle flags defined here to create an ITAM Matrix Report that will give you a simple way to visualize the state of all your assets at any given time</li>
+</ul>
+</section>
+<section>
+<h3 class="head3"><strong><span id="page_44" role="doc-pagebreak" aria-label="page 44" />What Is an Asset?</strong></h3>
+<p class="noindent">Up to this point, we have not yet turned a critical eye to what we mean by an asset. The concept of Information Technology is generally agreeable, as is Management, so we will skip past those. But what is an asset? Definitions abound:</p>
+<ul class="unlist"><li class="C199"> Black’s Legal Dictionary defines an asset as “the entire property of a person, association, corporation, or estate that is applicable or subject to the payments of his/her/its debts.”</li>
+<li class="C199"> ITILv3 Framework defines an asset as “Any Resource or Capability. Assets of a Service Provider include anything that could contribute to the delivery of a Service.”</li>
+<li class="C199"> Technopedia defines an asset as “a piece of software or hardware within an information technology environment.”</li>
+</ul>
+<p class="indent">These terms use different wording, but there are two commonalities: assets have a financial ownership component and a usage component. This two-pronged nature makes sense when we examine it within the larger concept of “information technology asset management.” To manage these assets, we will need to know the asset’s ownership and the asset’s usage. We have already established a proof for usage: the asset must appear within the discovery system’s record of note. Where will proof of ownership come from? From an organization’s purchase records, maintained by the Procurement Team, value-added resellers (VARs), or publisher/ manufacturers selling the assets.</p>
+<p class="indent">This intellectual exercise has given us a precise definition of what an asset is, and a test to verify that an item is, in fact, an asset. Every CMDB or Asset MDR on the market has a field for Purchase Order or Invoice Record and a field for Discovery Date. If either of those fields do not have an entry in them, then we can assume that the required evidence hasn’t been located. If either of those fields is complete, then we can assume (and verify) by going back to the record of note and confirming that, yes, this device or installation appears in this source. This, then, extends the ITAM team’s mandate: to manage an asset, the source discovery record and source purchase record MUST BOTH be entered into the corresponding fields within the CMDB/Asset MDR.</p>
+</section>
+<section>
+<h3 class="head3"><strong><span id="page_45" role="doc-pagebreak" aria-label="page 45" />The Asset Lifecycle</strong></h3>
+<p class="noindent">Before it’s possible to dive in and create an ITAM Matrix, we must discuss the Asset Lifecycle, which looms large over the entire process. Simply put, all assets (regardless if they are hardware or software, virtual or physical) will go through the same steps over and over again. They are bought, made ready, deployed out to the field, recovered, and then either reused, recycled, or thrown away. Each and every CMDB and Asset MDR has a flag to report on an asset’s lifecycle state. Some will use different terminology. Some will add or combine steps within the cycle. Some will allow the ITAM team to create their own flags. If there is any tool or process more critical to organized hardware and software asset management, this author has yet to come across it.</p>
+<p class="indent"><a href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_181">Figure 4.1</a> describes the asset lifecycle steps within <em>The Pragmatic ITAM Method</em>, along with similar terminology you may see in other ITAM methodologies or tools.</p>
+<table class="table1">
+<tr class="T187_FirstRow"><td class="C410"><strong>Steps</strong></td>
+<td class="C410"><strong>Definition</strong></td>
+<td class="C412"><strong>Also known as</strong></td>
+</tr>
+<tr class="T187_Row"><td class="C411"><strong>Step One—Procured</strong></td>
+<td class="C411">Money, or the promise of money, has been paid for the possession of or right to use the asset.</td>
+<td class="C413">Purchased, Acquired, Requested</td>
+</tr>
+<tr class="T187_Row"><td class="C411"><strong>Step Two—Inventoried</strong></td>
+<td class="C411">Asset has been physically received and is being made ready for use in the computing environment.</td>
+<td class="C413">Delivered, Received, Processed, Making Ready</td>
+</tr>
+<tr class="T187_Row"><td class="C411"><strong>Step Three—Installed</strong></td>
+<td class="C411">Asset is active in the computing environment.</td>
+<td class="C413">In Use, Deployed, Implemented, Active</td>
+</tr>
+<tr class="T187_Row"><td class="C411"><strong>Step Four—Recovered</strong></td>
+<td class="C411">Asset has been removed from the computing environment temporarily, with the intent it will be used again.</td>
+<td class="C413">Returned, Fit for use, Recycled</td>
+</tr>
+<tr class="T187_LastRow"><td class="C411"><strong>Step Five—Disposed</strong></td>
+<td class="C411">Asset has been removed from the computing environment permanently and is no longer the property or concern of the organization.</td>
+<td class="C413">Retired, Sold, Destroyed, Trashed, Removed from service, Donated</td>
+</tr>
+</table>
+<p class="figure"><a id="id_181" /></p>
+<p class="figcaption"><strong><em>Figure 4.1 A simple 5-step lifecycle</em></strong></p>
+<section>
+<h4 class="head4"><strong><em><span id="page_46" role="doc-pagebreak" aria-label="page 46" />Leveraging the Asset Lifecycle</em></strong></h4>
+<p class="noindent">Typically, the first questions business leadership asks of ITAM teams are around asset states:</p>
+<ul class="unlist"><li class="C199"> How many servers are in use?</li>
+<li class="C199"> How many laptops do we have in the inventory?</li>
+<li class="C199"> How many installations of a specific software are being used in a certain area?</li>
+</ul>
+<p class="indent">An ITAM team with a good grip on their Asset Lifecycle flags will be able to answer those questions quickly enough.</p>
+<p class="indent">And that is where the trouble begins.</p>
+<p class="indent">Modern computing environments are dynamic by nature. Computers and servers are constantly brought into and out of the environment. Laptops get lost over the weekend. Software keys are shared with co-workers. Too often, these changes occur and ITAM teams are never notified to update the lifecycle flag.</p>
+<p class="indent">This is the crux of the trustworthy data issue facing ITAM teams: how can a manually set flag ever accurately reflect the actual state of a dynamic reality? This problem should sound similar to the same questions René Descartes answers earlier in this book. Remember, Descartes proves his existence by recognizing he must exist for other items to interact with him. It doesn’t matter if that interaction was really real, or a misinterpretation of his senses, or a dream, or some evil genius messing with his mind.</p>
+<p class="indent">Just like Descartes, in order to prove something exists along the spectrum of the Asset Lifecycle, let’s look to where that thing interacts with something else. To put it another way, let’s change the definition of each of these five steps to set expectations for the kinds of data the ITAM team ought to receive. As an example, let’s start with “Installed,” because it is the easiest and the details were already discussed earlier in this book.<span class="sup"><a epub:type="noteref" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_70" id="id_69" role="doc-noteref">1</a></span></p>
+<p class="indent">Instead of defining Installed as “the item is being actively used in the computing environment,” let’s alter it to include an expectation. If something is being used, should it not be discoverable? And if not discoverable, then should it not appear in some other interaction? Say, for instance, a <span id="page_47" role="doc-pagebreak" aria-label="page 47" />trouble call into the Help Desk? Or a visual inventory, where an individual can log:</p>
+<p class="indent">At [LOCATION] I saw the following serial numbers. Signed, [NAME] on [DATE]</p>
+<p class="indent">If the asset suddenly stops appearing and can no longer be found, then it must not be considered Installed.</p>
+<p class="indent">Consider the following chart, delineating each lifecycle step, definition, data expectation, and the potential sources that could provide that data:</p>
+<table class="table1">
+<tr class="T188_FirstRow"><td class="C410"><strong>State</strong></td>
+<td class="C410"><strong>Definition</strong></td>
+<td class="C410"><strong>Data Expectation</strong></td>
+<td class="C412"><strong>Data Sources</strong></td>
+</tr>
+<tr class="T188_Row"><td class="C411"><strong>Procured</strong></td>
+<td class="C411">Money, or the promise of money, has been paid for the possession or right to use the asset</td>
+<td class="C411"><strong>✓</strong> Purchase Order or Invoice - Bill of Lading details - Visual Inspection - Electronic Inventory - Certificate of Disposal or Custody Change</td>
+<td class="C413">Purchasing Department Value Added Reseller Manufacturer/ Publisher</td>
+</tr>
+<tr class="T188_Row"><td class="C411"><strong>Inventoried</strong></td>
+<td class="C411">Asset has been physically received, and is being made ready for use in the computing environment</td>
+<td class="C411"><strong>✓</strong> Purchase Order or Invoice <strong>✓</strong> Bill of Lading details <strong>✓</strong> Visual Inspection - Electronic Inventory - Certificate of Disposal or Custody Change</td>
+<td class="C413">Receiving Department Inventory/Depot Manager</td>
+</tr>
+<tr class="T188_Row"><td class="C411"><strong>Installed</strong></td>
+<td class="C411">Asset is active in the computing environment</td>
+<td class="C411"><strong>✓</strong> Purchase Order or Invoice <strong>✓</strong> Bill of Lading details <strong>✓</strong> Visual Inspection <strong>✓</strong> Electronic Inventory - Certificate of Disposal or Custody Change</td>
+<td class="C413">Electronic Inventory Service Management Asset Owner User</td>
+</tr>
+<tr class="T188_Row"><td class="C411"><strong>Recovered</strong></td>
+<td class="C411">Asset has been removed from the computing environment temporarily, with the intent it will be used again</td>
+<td class="C411"><strong>✓</strong> Purchase Order or Invoice <strong>✓</strong> Bill of Lading details <strong>✓</strong> Visual Inspection - Electronic Inventory - Certificate of Disposal or Custody Change</td>
+<td class="C413">Receiving Department Inventory/Depot Manager</td>
+</tr>
+<tr class="T188_LastRow"><td class="C411"><strong>Disposed</strong></td>
+<td class="C411">Asset has been removed from the computing environment permanently and is no longer the property or concern of the organization</td>
+<td class="C411"><strong>✓</strong> Purchase Order or Invoice <strong>✓</strong> Bill of Lading details - Visual Inspection - Electronic Inventory <strong>✓</strong> Certificate of Disposal or Custody Change</td>
+<td class="C413">Inventory/Depot Manager Disposal Company New owner of asset</td>
+</tr>
+</table>
+<p class="indent"><span id="page_48" role="doc-pagebreak" aria-label="page 48" />Each corporation is organized differently, and these departments might not be named outright or may be named differently. But whatever person, group, or department is performing these necessary and critical business functions, they ought to be able to gather these data points and pass them along to the ITAM team.</p>
+<p class="indent">Also consider that the data expectations of “Inventoried” and “Recovered” are the same. If an asset is brought out of service, and is deemed to still have some usable life left, it would need to be actively made ready for reuse, most likely by the same team that is making newly received assets ready for use. Some organizations might have a business need or desire to know how many reuses an asset undergoes before disposal. Those organizations will need to find some sort of differentiator data point to report on those events. Finally, and most important to <em>The Pragmatic ITAM Method</em>, the number of Recovered assets is a direct indicator as to how well the ITAM team is reducing the cost-of-ownership of these assets. Every asset recovered and reused means a new asset does not need to be purchased!</p>
+</section>
+</section>
+<section>
+<h3 class="head3"><strong>Generating the ITAM Matrix Report</strong></h3>
+<p class="noindent">A list of assets and their associated lifecycle flags is helpful to an extent, but does not give us a full picture of the state of our computing environment. It is much more useful to have assets arranged in such a way that it’s easy to see where attention needs to be focused for our ITAM data to be as complete as possible. For this, we have the ITAM Matrix Report, which will let us make snap decisions and prioritize and address any potential problems easily.</p>
+<p class="indent">The ITAM Matrix Report will require a two-step approach. The first step is to organize the CMDB or Asset MDR records into a quadrant report, à la Pascal’s Wager. We will use this report as a test or predictor to see if the asset record’s Asset Lifecycle flag is set appropriately. The second step will then test and verify these flags are set correctly, and at the same time, fix the ones that are not.</p>
+<p class="indent">Differences between hardware and software asset records will become important in this phase of <em>The Pragmatic ITAM Method</em>. The ITAM Matrix Report will need to be repeated: once for hardware, and once for software (the reasoning will become clear in the next section).</p>
+<p class="indent"><span id="page_49" role="doc-pagebreak" aria-label="page 49" />The results of this exercise will be a verifiably accurate CMDB/Asset MDR that will:</p>
+<ul class="unlist"><li class="C199"> Provide a solid reporting foundation for software installation and license consumption reports</li>
+<li class="C199"> Generate a handful of meaningful Critical Success Factors and Key Performance Indicators to track ITAM team’s impact</li>
+<li class="C199"> Provide reassurance to ITAM’s data customers that their CMDB/Asset MDR reports are reliable and trustworthy</li>
+</ul>
+<section>
+<h4 class="head4"><strong><em>Step 1: The Four Quadrant Report</em></strong></h4>
+<p class="noindent">Thanks to the Discovery Source Alignment report, we have a verified and curated source of truth for the corporate computing environment. And thanks to our examination and definition exercise around the Asset Lifecycle steps, we know that anything on the Discovery Source Alignment report ought to be considered Installed within the environment. Lastly, thanks to that same exercise, we know that any asset flagged as Installed cannot be in any other state. The question “Is this asset Installed/In Use?” is now considered categorically bivalent, meaning the answer can only be yes or no.</p>
+<p class="indent">Earlier in this chapter, we also reduced the concept of “ownership” into a bivalent question. If a specific asset has a purchase order (PO) and an invoice, then the organization has a fiduciary interest in that specific asset. That interest only ends with a properly recorded Certificate of Destruction. Without a PO/invoice, the ITAM team must continue their research to find the answer to whether the asset is owned and therefore relevant to their ITAM goals. No longer is the old idea of “possession is nine-tenths of the law” relevant. It is now ten-tenths.</p>
+<p class="indent">We now have two tests that are both demonstrably bivalent and interrelated, which means we can leverage Pascal’s Wager to help organize our data, discover knowledge gaps, and further validate the information coming out of the CMDB or Asset MDR. It would be optimal to generate this report within the CMDB or Asset MDR itself. At the time of publication, I am not aware of any CMDB or Asset MDR that has a report like this baked into the user interface. However, mostly all allow for a universal view or table view of all the hardware assets. The ITAM team <span id="page_50" role="doc-pagebreak" aria-label="page 50" />can filter those views to obtain the numbers to complete the report. If your organization has not yet merged the purchase data with the electronic inventory data, it is still possible to complete this report manually in a simple spreadsheet or database.<span class="sup"><a epub:type="noteref" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_72" id="id_71" role="doc-noteref">2</a></span></p>
+<p class="figure"><a id="id_182" /></p>
+<p class="figcaption"><strong><em>Figure 4.2 A rendering of the four-quadrant ITAM Matrix report</em></strong></p>
+</section>
+<section>
+<h4 class="head4"><strong><em>Step 2: Normalizing the Asset Lifecycle Flags</em></strong></h4>
+<p class="noindent">Another way to look at the first step of the ITAM Matrix Report is that it predicts how the Asset Lifecycle flag should be set. Consider <a href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_182">Figure 4.2</a>. Optimally, all the asset records that answer the “Are we using it?” question affirmatively, ought to have their asset lifecycle flag set to Installed, In Use, or something similar. At the same time, no Installed or in use asset flags should show up on the other two quadrants. That is what the second step intends to show.</p>
+<p class="figure"><span id="page_51" role="doc-pagebreak" aria-label="page 51" /></p>
+<p class="figcaption"><strong><em>Figure 4.3 The four-quadrant ITAM Matrix with Quadrant 4 breakout (as a simple pie chart)</em></strong></p>
+<p class="indent"><em>The Pragmatic ITAM Method</em> recommends a simple pie chart to break out the Asset Lifecycle flag for each quadrant. A typical report would look something like <a href="11_Chapter_4_Starting_The_Pragmatic.xhtml#page_51">Figure 4.3</a>.</p>
+<p class="indent">At this point, the question arises, “Why make the distinction between owned and unowned assets?” The answer is that owned and unowned hardware are treated differently by software license agreements. Legal analysis is pretty clear (and aligns with the common sense notion) that you, as the hardware owner, are responsible for ensuring that the software installed on that hardware is duly-purchased.<span class="sup"><a epub:type="noteref" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_74" id="id_73" role="doc-noteref">3</a></span> But if you do not own it, what then? Hardware brought in by employees under a BYOD agreement is usually covered by user-based or “right of second use” use rights. But hardware that supports software or software as a service (SaaS) could be the responsibility of either the service provider or the customer. The answer, as any long-in-the-tooth SAM Manager will tell you, is in the contract. When in doubt, always go back to the beginning of the service agreement.</p>
+</section>
+</section>
+<section>
+<h3 class="head3"><strong>Using the ITAM Matrix on Software Assets: Fingerprinting</strong></h3>
+<p class="noindent">The obvious answer to the ITAM Matrix impact on software assets will be updating the hardware’s lifecycle flags. As hardware assets move in and out of an Installed state, duly-purchased use licenses will need to be applied or <span id="page_52" role="doc-pagebreak" aria-label="page 52" />recovered. This activity would have a direct impact on the corporation’s license position reports. But there is another story lurking in this data narrative that will become more useful to the overall trustworthiness of the CMDB/MDR: software fingerprinting.</p>
+<p class="indent">Software modeling is taking individual software installation entries and aligning them into an umbrella license model. This is necessary because of a lack of consistency between how installed software is detected and displayed within the electronic inventory reports, and how the written license documentation describes the use rights granted to the purchaser. In the sample chart, a number of different installations can satisfy a number of different licensed use cases, all depending upon the wording of the license.</p>
+<p class="indent">This many to many relationship (or n:n scenario) is difficult for computers to deal with. If there is no hard-and-fast rule that says “this means that” (a one to one relationship or 1:1 scenario) or “any of these things means this” (known as a many to one relationship or n:1 scenario) computers have a hard time knowing what to do.</p>
+<p class="indent">Software Asset Management systems struggle with this activity: the attempt of taking the raw discoverable information and matching it to the software use rights the company actually has. Every SAM product on the market uses a slightly different strategy to figure out clear-cut relationships so their systems can correctly match the software installed to the use right you have duly purchased. This process is known as “fingerprinting.”</p>
+<p class="indent">Fingerprinting is not necessarily the same as normalization, although the end-product of both activities is a standardized and uniform nomenclature. Data normalization is a process where the different ways and meanings of data inputted into a field are made uniform. The following list is a normalization of a publisher’s name, and all the ways it can be represented while still meaning the same publisher:</p>
+<table class="table1">
+<tr class="T189_FirstRow"><td class="C410"><strong>Publisher Name: displayed</strong></td>
+<td class="C410"><strong>Means</strong></td>
+<td class="C412"><strong>Publisher Name: normalized</strong></td>
+</tr>
+<tr class="T189_Row"><td class="C411">IBM</td>
+<td class="C414">}</td>
+<td class="C415">IBM</td>
+</tr>
+<tr class="T189_Row"><td class="C411">IBM, Inc.</td>
+<td class="C414">}</td>
+<td class="C415">IBM</td>
+</tr>
+<tr class="T189_Row"><td class="C411">dba IBM</td>
+<td class="C414">}</td>
+<td class="C415">IBM</td>
+</tr>
+<tr class="T189_Row"><td class="C411">International Business Machines</td>
+<td class="C414">}</td>
+<td class="C415">IBM</td>
+</tr>
+<tr class="T189_LastRow"><td class="C411">1BM</td>
+<td class="C414">}</td>
+<td class="C415">IBM</td>
+</tr>
+</table>
+<p class="indent"><span id="page_53" role="doc-pagebreak" aria-label="page 53" />The difference is that there is no association between different data sets. Regardless if the Publisher Name displays “IBM”, “IBM, Inc.”, or “International Business Machines,” the meaning is the same: the name of the publisher of this product. With fingerprinting, we are inserting meaning (e.g., a relationship between two different data fields) that might not have existed before. Software installations described as “Funky Widget v1.2” and “Funky Widget v1.1” both consume the same duly-purchased use licenses called “Funky Widget v1.” Nothing about the names of the installed software gives us any inkling of what licenses cover it.</p>
+<p class="indent">Therefore, the ITAM Matrix is the perfect report to call out discovered software that has not (or cannot) be associated with duly-purchased use licenses. <a href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_183">Figure 4.4</a> lays out the predictions nicely.</p>
+<p class="figure"><a id="id_183" /></p>
+<p class="figcaption"><strong><em>Figure 4.4 The four-quadrant ITAM Matrix report, focused on software assets only</em></strong></p>
+<p class="noindent"><strong>Quadrant Four</strong> will contain all the properly associated installation and license records.</p>
+<p class="noindent"><strong>Quadrant Three</strong> will contain software licenses that have no matching software installations (either because the fingerprinting process has not been attempted, or there are no associated software installations to be matched).</p>
+<p class="noindent"><strong><span id="page_54" role="doc-pagebreak" aria-label="page 54" />Quadrant Two</strong> will similarly contain software installations that have no matching software licenses (either because the fingerprinting process has not been attempted, or there are no duly-purchased software license records to associate).</p>
+<p class="indenttop">No records will qualify for <strong>Quadrant One (i.e., No/No).</strong><span class="sup"><a epub:type="noteref" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_76" id="id_75" role="doc-noteref">4</a></span></p>
+</section>
+<section>
+<h3 class="head3"><strong>Responding to the ITAM Matrix Report</strong></h3>
+<section>
+<h4 class="head4"><strong><em>Critical Success Factors</em></strong></h4>
+<p class="nulist2">1. <strong>Every hardware asset in the organization’s computing environment will have purchase and usage information recorded, in order to be considered a “managed asset”</strong></p>
+<p class="noindent1">Remember that purchase or usage information that cannot be harvested electronically will require manual effort to discover, rectify, and update the asset record. Organizations with immature discovery and procurement processes might take longer to get this information organized and presented to the ITAM team.</p>
+<p class="nulist2">2. <strong>Maximum number of assets are tracked in Y/Y quadrant</strong></p>
+<p class="noindent1">When an ITAM team begins following the tenets of <em>The Pragmatic ITAM Method</em>, quadrant populations can be all over the place. But, as the team continues working through the methodology, more and more of the asset records will fall into Quadrant Four (Yes/Yes). Eventually, most of the asset records ought to be in Quadrant Four. If not, then something is wrong and the ITAM team should provide an explanation.</p>
+<p class="nulist2">3. <strong>Asset lifecycle flags are correct within +/- percent</strong></p>
+<p class="noindent1">This measure is about exception management and how well other teams—Service Management, Deployment, Inventory Management, and so on—are updating the CMDB/Asset MDR. If these <span id="page_55" role="doc-pagebreak" aria-label="page 55" />teams are immediately updating the lifecycle flags as they receive, deploy, service, and retire assets, this measure will be very high. However, if the ITAM team has to constantly spend time fixing inaccurate asset lifecycle flags, it could signal underlying issues. Are staffing levels too low? Are standard operating procedures not being followed or do they need refreshing? Could more automation between management systems be a solution?</p>
+</section>
+<section>
+<h4 class="head4"><strong><em>Key Performance Indicators</em></strong></h4>
+<p class="nulist2">1. <strong>The count of Unknown-Unknown Assets in Quadrant One continues to decrease, approaching zero percent</strong></p>
+<p class="noindent1">This KPI is a direct measure of the ITAM team’s effectiveness as they begin their work. All existing data is considered suspect until the ITAM team has been able to verify it. As procurement, disposal, and electronic inventory details are added to the CMDB or Asset MDR, this number will decrease. At the same time, the counts in the other three quadrants should increase to various degrees. Eventually, all the assets should be able to be moved out of this quadrant, either by electronic inventory, visual inspection, incorporating more SSoT inventories, or disposal activities. Any assets that cannot be moved out of this quadrant should have a ready explanation from the ITAM team.</p>
+<p class="nulist2">2. <strong>The count of Managed Assets continues to increase, approaching 100 percent</strong></p>
+<p class="noindent1">This KPI is a direct measure of the ITAM team’s maturity. There will always be some outliers from the other two quadrants as the team discovers new purchases and deployments that slipped through the usual process controls. The real telling story in this KPI is the continual and incremental improvement. Any iterative variation in this number should have an explanation from the ITAM team (e.g., Merger &amp; Acquisition activity).</p>
+<p class="nulist2">3. <strong>The count of Asset Lifecycle exceptions for each quadrant of the ITAM Matrix Report continues to decrease, approaching zero percent</strong></p>
+<p class="noindent1">Inside the population of each quadrant, the Asset Lifecycle flag should be examined and any assets with a nonsequitur flag should <span id="page_56" role="doc-pagebreak" aria-label="page 56" />demand further inspection. For the “in use” quadrants, any asset record that is not flagged as Installed should be considered an exception and counted as part of this report. The same goes for the “not in use” quadrants, only the focus will be assets that are flagged as Installed. These asset records should have their Asset Lifecycle flag updated as soon as possible, as this will have a direct impact on software license and usage counts.</p>
+<p class="indent">There will be exceptions to this KPI; some normal variants are listed in the following chart with potential tests to ensure these variants resolve themselves. Whether or not these variants need to be tracked as separate KPIs should be left up to the ITAM and IT leadership teams.</p>
+<table class="table1">
+<tr class="T190_FirstRow"><td class="C410"><strong>Situation</strong></td>
+<td class="C410"><strong>Lifecycle Flag</strong></td>
+<td class="C412"><strong>Notes</strong></td>
+</tr>
+<tr class="T190_LastRow"><td class="C411">Systems being reimaged</td>
+<td class="C411">Wrong flag: Installed Correct flag: Recovered (possibly Inventoried)</td>
+<td class="C413">The modern trend is for “zero touch” or “factory imaged” hardware, where the new hardware will either be preconfigured for the corporate computing environment at the factory, or will receive those instructions upon first bootup by the end-user. However, reimaging of recovered systems (and subsequent destruction of critical data from the old user) should still be happening. To be reimaged, these systems might need to temporarily log into the corporate environment with an administrative account. They might also be online long enough to be discovered by an ITSec vulnerability scan or even the device’s Command &amp; Control system (read: SSoT). This might make the CMDB/Asset MDR <em>think</em> these systems are deployed when they are still with IT. The same AD login and IP Address segment should be enough to identify such devices, call them out as exceptions, and update the lifecycle flag.</td>
+</tr>
+</table>
+<table>
+<tr class="T191_FirstRow"><td class="C411"><span id="page_57" role="doc-pagebreak" aria-label="page 57" />Load balancers and offline recovery systems</td>
+<td class="C411">Wrong flag: Inventoried Correct flag: Installed</td>
+<td class="C413">Load balancers are tricky. They are supposed to sit there, all quiet, but at the ready, then bootup to handle a sudden surge in system demand: website activity, database record queries, and so on. While offline, our discovery tools might not pick them up. Also, our inclination is that, while offline, these systems should not consume any software license. However, there are software licenses where, even while offline, the device is required to be licensed. The best solution is to first confirm there is software on these systems that grants special licensing rights to load balancers and offline recovery systems. If so, tag these systems in the CMDB/Asset MDR with an appropriate “purpose” attribute, and ensure your license consumption counts include these systems.</td>
+</tr>
+<tr class="T191_LastRow"><td class="C411">Project Go-Live or Mass Rollouts</td>
+<td class="C411">Wrong flag: Inventoried Correct flag: Installed</td>
+<td class="C413">Congratulations! The new site (be it branch, hospital wing, data center, or manufacturing complex) goes live next week! The work areas are ready to receive workers, with all their desktops and laptops and servers awaiting to be turned on and productive. Or maybe, as part of the initiation or kickoff celebration, the users will stop past a ‘staging area’ to pick up their equipment and set it up themselves. Either way—how does the ITAM program properly record these devices’ asset lifecycle? If in the work areas, and powered on, but not logged into the network, are they really deployed? If they are resting in the staging area, awaiting pickup, are they really in inventory? These devices and their software should be flagged as Installed. As soon as they are pulled out of the generally available inventory population, they are serving a readily defined purpose—whatever project or rollout the project is focused on. The good news is, these exceptions will disappear as soon as the go-live or rollout completes. The devices will then behave normally (i.e., logging into the network, sending e-mails, updating records, etc.), which will then appear in the Discovery Tool Alignment report as expected.</td>
+</tr>
+</table>
+<hr />
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_69" id="id_70" role="doc-backlink">1</a></span> see: Discovery Source Alignment</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_71" id="id_72" role="doc-backlink">2</a></span> I would caution putting too much effort into building a database or spreadsheet to run the ITAM Matrix Report. In the time it takes to compare and contrast the EI data with the Purchasing data, the data itself will be almost too old to be relevant. Further, as you will see later in the book, such a manual report will have duplicated a healthy portion of the CMDB anyway. In the long run, it is best from a resource-investment perspective to regularly run this report only after both EI and Purchasing data is being regularly uploaded and/or inputted into the CMDB or Asset MDR.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_73" id="id_74" role="doc-backlink">3</a></span> “Due” in the legal sense, as something owed to a party, that is, “Due Process” is the legal process owed to the accused by the state. Therefore, “duly purchased” means that a purchasing process is followed (or, at least, has been) and completed for one party to properly pay another.</p>
+<p class="footnote"><span class="sup"><a epub:type="backlink" href="11_Chapter_4_Starting_The_Pragmatic.xhtml#id_75" id="id_76" role="doc-backlink">4</a></span> Quadrant One represents CMDB/Asset MDR software records where there is no installation evidence (i.e., no mention in the Electronic Inventory SSoT) and no purchase records (that means neither the corporate Procurement team, the Value-Added Reseller, nor the Publisher themselves have a PO or Invoice). After twenty years in ITAM, I have never even seen a CMDB or SAM tool in such bad shape that such a software record exists.</p>
+</section>
+</section>
+</section>
+</section>
+</body></html>

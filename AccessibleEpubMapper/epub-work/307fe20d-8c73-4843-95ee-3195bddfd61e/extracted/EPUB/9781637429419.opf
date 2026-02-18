@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns:dc="http://purl.org/dc/elements/1.1/" xml:lang="en" version="3.0" unique-identifier="p9781637429419" xmlns="http://www.idpf.org/2007/opf" xmlns:dcterms="http://purl.org/dc/terms/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title>Rethinking Information</dc:title>
+    <dc:date>2019</dc:date>
+    <dc:identifier id="9781637429419">9781637429419</dc:identifier>
+    <dc:format>166 pages</dc:format>
+    <dc:type>Text</dc:type>
+    <dc:rights>Copyright © Business Expert Press, LLC, 2026</dc:rights>
+    <dc:publisher>Business Expert Press</dc:publisher>
+    
+    <dc:language>en</dc:language>
+    <dc:creator id="creator1">Jeremy L. Boerger</dc:creator>
+    <meta refines="#creator1" property="display-seq" xmlns="">1</meta>
+  <meta name="cover" content="cover-image" />
+<meta property="dcterms:modified">2026-01-22T05:38:16Z</meta>
+<meta property="schema:accessMode">textual</meta>
+<meta property="schema:accessMode">visual</meta>
+<meta property="schema:accessModeSufficient">textual,visual</meta>
+<meta property="schema:accessibilityFeature">alternativeText</meta>
+<meta property="schema:accessibilityFeature">pageBreakMarkers</meta>
+<meta property="schema:accessibilityFeature">readingOrder</meta>
+<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+<meta property="schema:accessibilityFeature">tableOfContents</meta>
+<meta property="schema:accessibilityFeature">ARIA</meta>
+<meta property="schema:accessibilityFeature">index</meta>
+<meta property="schema:accessibilityHazard">none</meta>
+<meta property="schema:accessibilitySummary">The publication contains alternative text for some complex diagrams. The publication meets WCAG 2.2 Level AA.</meta>
+<meta property="dcterms:conformsTo">EPUB Accessibility 1.1 - WCAG 2.2 Level AA</meta>
+<meta property="a11y:certifiedBy">Bloomsbury Publishing</meta>
+<meta property="rendition:layout">reflowable</meta>
+<meta property="rendition:orientation">auto</meta>
+</metadata>
+  <manifest>
+    <item id="nav" href="nav/nav.xhtml" media-type="application/xhtml+xml" properties="nav" />
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="css" href="css/epub.css" media-type="text/css" />
+    <item id="nav_00" href="xhtml/00_Halftitle_Page.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_01" href="xhtml/01_Title_Page.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_02" href="xhtml/02_Copyright_Page.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_03" href="xhtml/03_Dedication.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_04" href="xhtml/04_Description.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_05" href="xhtml/05_Contents.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_06" href="xhtml/06_List_of_Figures.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_07" href="xhtml/07_Acknowledgments.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_08" href="xhtml/08_Chapter_1_Introduction.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_09" href="xhtml/09_Chapter_2_The_Philosophy_of_ITAM.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_10" href="xhtml/10_Chapter_3_Starting_The_Pragmatic.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_11" href="xhtml/11_Chapter_4_Starting_The_Pragmatic.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_12" href="xhtml/12_Chapter_5_Starting_The_Pragmatic.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_13" href="xhtml/13_Chapter_6_Weaponizing_Your_ITAM.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_14" href="xhtml/14_Chapter_7_Building_the_Infrastru.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_15" href="xhtml/15_Chapter_8_The_Future_of_ITAM.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_16" href="xhtml/16_Chapter_9_Conclusion.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_17" href="xhtml/17_Appendix_A_Common_ITAM__Critical.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_18" href="xhtml/18_Appendix_B_Common_ITAM_Acronyms.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_19" href="xhtml/19_References.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_20" href="xhtml/20_About_the_Author.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_21" href="xhtml/21_Index.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav_22" href="xhtml/22_Backmatter.xhtml" media-type="application/xhtml+xml" />
+    <item id="a105_2" href="img/105_2.png" media-type="image/png" />
+    <item id="a161_1" href="img/161_1.png" media-type="image/png" />
+    <item id="a28_1" href="img/28_1.png" media-type="image/png" />
+    <item id="a32_1" href="img/32_1.png" media-type="image/png" />
+    <item id="a34_1" href="img/34_1.png" media-type="image/png" />
+    <item id="a35_1" href="img/35_1.png" media-type="image/png" />
+    <item id="a3_1" href="img/3_1.png" media-type="image/png" />
+    <item id="a51_1" href="img/51_1.png" media-type="image/png" />
+    <item id="a52_1" href="img/52_1.png" media-type="image/png" />
+    <item id="a59_1" href="img/59_1.png" media-type="image/png" />
+    <item id="a64_1" href="img/64_1.png" media-type="image/png" />
+    <item id="a65_1" href="img/65_1.png" media-type="image/png" />
+    <item id="a67_1" href="img/67_1.png" media-type="image/png" />
+    <item id="a83_1" href="img/83_1.png" media-type="image/png" />
+    <item id="a83_2" href="img/83_2.png" media-type="image/png" />
+    <item id="a85_1" href="img/85_1.png" media-type="image/png" />
+    <item id="a85_2" href="img/85_2.png" media-type="image/png" />
+    <item id="pt" href="xhtml/page-template.xpgt" media-type="application/vnd.adobe.page-template+xml" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover" linear="no" />
+    <itemref idref="nav_01" linear="yes" />
+    <itemref idref="nav_02" linear="yes" />
+    <itemref idref="nav_03" linear="yes" />
+    <itemref idref="nav_04" linear="yes" />
+    <itemref idref="nav_05" linear="yes" />
+    <itemref idref="nav_06" linear="yes" />
+    <itemref idref="nav_07" linear="yes" />
+    <itemref idref="nav_08" linear="yes" />
+    <itemref idref="nav_09" linear="yes" />
+    <itemref idref="nav_10" linear="yes" />
+    <itemref idref="nav_11" linear="yes" />
+    <itemref idref="nav_12" linear="yes" />
+    <itemref idref="nav_13" linear="yes" />
+    <itemref idref="nav_14" linear="yes" />
+    <itemref idref="nav_15" linear="yes" />
+    <itemref idref="nav_16" linear="yes" />
+    <itemref idref="nav_17" linear="yes" />
+    <itemref idref="nav_18" linear="yes" />
+    <itemref idref="nav_19" linear="yes" />
+    <itemref idref="nav_20" linear="yes" />
+    <itemref idref="nav_21" linear="yes" />
+    <itemref idref="nav_22" linear="yes" />
+  </spine><guide><reference type="cover" title="Cover" href="xhtml/00_Cover.xhtml" />
+<reference type="toc" title="Table of Contents" href="xhtml/toccontent.xhtml#tocaa" />
+<reference type="text" title="Start Reading" href="xhtml/chapterstart.xhtml#sec_prologue" />
+</guide>
+</package>
