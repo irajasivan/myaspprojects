@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AccessibleEpubMapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+327b2802dfbae1d13466a89250c830ae4747c54f")]
 [assembly: System.Reflection.AssemblyProductAttribute("AccessibleEpubMapper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AccessibleEpubMapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

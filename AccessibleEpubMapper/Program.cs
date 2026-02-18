@@ -18,6 +18,8 @@ builder.Services.AddControllers()
         options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;
     });
 
+builder.WebHost.UseUrls("http://0.0.0.0:80");
+
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 

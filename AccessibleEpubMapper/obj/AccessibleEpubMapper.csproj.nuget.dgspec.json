@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj": {}
+    "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj": {}
   },
   "projects": {
-    "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj": {
+    "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj",
+        "projectUniqueName": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj",
         "projectName": "AccessibleEpubMapper",
-        "projectPath": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj",
+        "projectPath": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\AccessibleEpubMapper.csproj",
         "packagesPath": "C:\\Users\\ilayarajap\\.nuget\\packages\\",
-        "outputPath": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\obj\\",
+        "outputPath": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

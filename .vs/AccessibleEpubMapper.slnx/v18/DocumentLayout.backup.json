@@ -1,49 +1,53 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\myprojects\\AccessibleEpubMapper\\",
+  "WorkspaceRootPath": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\controllers\\epubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\controllers\\epubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\file-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\file-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\tag-mapper.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\tag-mapper.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\upload.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\upload.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\upload.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_pdfview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_pdfview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_filelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_filelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_mapping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_mapping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\controllers\\epubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\controllers\\epubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\file-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\file-list.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\tag-mapper.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\tag-mapper.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_pdfview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_pdfview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_editor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_filelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_filelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\epub\\_mapping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\epub\\_mapping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\mapping.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "AbsoluteMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|d:\\myprojects\\28-01-2026\\accessibleepubmapper\\accessibleepubmapper\\wwwroot\\js\\mapping.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{FF277311-BC2A-9647-4718-6F9823860717}|AccessibleEpubMapper\\AccessibleEpubMapper.csproj|solutionrelative:accessibleepubmapper\\wwwroot\\js\\mapping.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
@@ -54,7 +58,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,23 +66,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "upload.js",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\upload.js",
-              "RelativeDocumentMoniker": "AccessibleEpubMapper\\wwwroot\\js\\upload.js",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\upload.js",
-              "RelativeToolTip": "AccessibleEpubMapper\\wwwroot\\js\\upload.js",
-              "ViewState": "AgIAADoAAAAAAAAAAAAQwFwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-01-17T03:41:41.689Z"
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Program.cs",
+              "RelativeDocumentMoniker": "AccessibleEpubMapper\\Program.cs",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Program.cs",
+              "RelativeToolTip": "AccessibleEpubMapper\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:52:40.127Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "upload.js",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\upload.js",
+              "RelativeDocumentMoniker": "AccessibleEpubMapper\\wwwroot\\js\\upload.js",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\upload.js",
+              "RelativeToolTip": "AccessibleEpubMapper\\wwwroot\\js\\upload.js",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-17T03:41:41.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "_PDFView.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Epub\\_PDFView.cshtml",
               "ViewState": "AgIAABcAAAAAAAAAAAAAACEAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -86,11 +104,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -98,11 +116,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "_Editor.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Epub\\_Editor.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -110,36 +128,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "EpubController.cs",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Controllers\\EpubController.cs",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Controllers\\EpubController.cs",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Controllers\\EpubController.cs",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Controllers\\EpubController.cs",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Controllers\\EpubController.cs",
               "RelativeToolTip": "AccessibleEpubMapper\\Controllers\\EpubController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T06:38:36.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T06:38:36.314Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Epub\\Index.cshtml",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-14T13:06:07.383Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "mapping.js",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
               "RelativeToolTip": "AccessibleEpubMapper\\wwwroot\\js\\mapping.js",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwDwAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
@@ -147,11 +164,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "_FileList.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Epub\\_FileList.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -159,11 +176,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "_Mapping.cshtml",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
               "RelativeToolTip": "AccessibleEpubMapper\\Views\\Epub\\_Mapping.cshtml",
               "ViewState": "AgIAAHUAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -171,11 +188,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "file-list.js",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
               "RelativeToolTip": "AccessibleEpubMapper\\wwwroot\\js\\file-list.js",
               "ViewState": "AgIAAPgBAAAAAAAAAAAAwAUCAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
@@ -183,11 +200,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "tag-mapper.js",
-              "DocumentMoniker": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
+              "DocumentMoniker": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
               "RelativeDocumentMoniker": "AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
-              "ToolTip": "D:\\myprojects\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
+              "ToolTip": "D:\\myprojects\\28-01-2026\\AccessibleEpubMapper\\AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
               "RelativeToolTip": "AccessibleEpubMapper\\wwwroot\\js\\tag-mapper.js",
               "ViewState": "AgIAACUAAAAAAAAAAAAiwC8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
